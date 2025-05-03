@@ -1,93 +1,104 @@
-# APG GDPR texts for forms
+# APG Textos RGPD para formularios
+Contributors: artprojectgroup
 
+Tags: woocommerce, gdpr, contact form 7
 
+Requires at least: 5.0
 
-## Getting started
+Tested up to: 6.8
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Stable tag: 0.1
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+License: GNU General Public License v2 or later
 
-## Add your files
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-- [ ] [Create](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#create-a-file) or [upload](https://docs.gitlab.com/ee/user/project/repository/web_editor.html#upload-a-file) files
-- [ ] [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+WC requires at least: 5.6
 
-```
-cd existing_repo
-git remote add origin https://gitlab.com/artprojectgroup/apg-gdpr-texts-for-forms.git
-git branch -M main
-git push -uf origin main
-```
+WC tested up to: 9.7
 
-## Integrate with your tools
+License: GPLv3
 
-- [ ] [Set up project integrations](https://gitlab.com/artprojectgroup/apg-gdpr-texts-for-forms/-/settings/integrations)
+License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
-## Collaborate with your team
+Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 
-- [ ] [Invite team members and collaborators](https://docs.gitlab.com/ee/user/project/members/)
-- [ ] [Create a new merge request](https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html)
-- [ ] [Automatically close issues from merge requests](https://docs.gitlab.com/ee/user/project/issues/managing_issues.html#closing-issues-automatically)
-- [ ] [Enable merge request approvals](https://docs.gitlab.com/ee/user/project/merge_requests/approvals/)
-- [ ] [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+## Descripción
+**APG Textos RGPD para formularios** añade los textos legales para adaptar WordPress y WooCommerce al RGPD.
 
-## Test and Deploy
+### Características
+* Textos totalmente personalizables.
+* Incluye el shortcode [privacy_policy] para añadir el enlace a la página de privacidad configurada en las opciones de Privacidad de WordPress.
+* CSS totalmente personalizable.
+* Incluye el shortcode [rgpd] para poder añadir los textos en cualquier formulario.
+* Añade los textos legales en el formulario de comentarios de WordPress.
+* Totalmente compatible con Contact Form 7.
+* Totalmente compatible con WooCommerce.
+* Totalmente compatible con el bloque Finalizar compra del editor de bloques de WordPress.
+* Añade los textos legales en el formulario de registro de WooCommerce.
+* Añade los textos legales en el formulario de valoración de producto de WooCommerce.
+* Añade los textos legales en el formulario de Finalizar compra de WooCommerce.
+* Añade un botón para borrar la cuenta en el formulario de Detalles de la cuenta de WooCommerce.
 
-Use the built-in continuous integration in GitLab.
+### Traducciones
+* Español ([**Art Project Group**](https://artprojectgroup.es/)).
+* English ([**Art Project Group**](https://artprojectgroup.es/)).
 
-- [ ] [Get started with GitLab CI/CD](https://docs.gitlab.com/ee/ci/quick_start/)
-- [ ] [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/ee/user/application_security/sast/)
-- [ ] [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/ee/topics/autodevops/requirements.html)
-- [ ] [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/ee/user/clusters/agent/)
-- [ ] [Set up protected environments](https://docs.gitlab.com/ee/ci/environments/protected_environments.html)
+### Soporte técnico
+**Art Project Group** te ofrece [**Soporte técnico**](https://artprojectgroup.es/tienda/ticket-de-soporte) para configurar o instalar ***APG Textos RGPD para formularios***.
 
-***
+### Origen
+**APG Textos RGPD para formularios** ha sido programado para satisfacer nuestras propias necesidades y las de nuestros clientes a la hora de implementar el RGPD en sus sitios web.
 
-# Editing this README
+### Más información
+En nuestro sitio web oficial puede obtener más información sobre [**APG Textos RGPD para formularios**](https://artprojectgroup.es/tienda/wc-apg-cont4). 
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+### Comentarios
+No olvides dejarnos tu comentario en:
 
-## Suggestions for a good README
+* [APG Textos RGPD para formularios](https://artprojectgroup.es/plugins-para-wordpress/apg-gdpr-texts-for-forms) en Art Project Group.
+* [Art Project Group](https://www.facebook.com/artprojectgroup) en Facebook.
+* [@artprojectgroup](https://twitter.com/artprojectgroup) en Twitter.
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+### Más plugins
+Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgroup.es/plugins-para-wordpress) y más [plugins para WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) en [Art Project Group](https://artprojectgroup.es) y en nuestro perfil en [WordPress](http://profiles.wordpress.org/artprojectgroup/).
 
-## Name
-Choose a self-explaining name for your project.
+## Instalación
+1. Puedes:
+ * Subir la carpeta `apg-rgpd` al directorio `/wp-content/plugins/` vía FTP. 
+ * Subir el archivo ZIP completo vía *Plugins -> Añadir nuevo -> Subir* en el Panel de Administración de tu instalación de WordPress.
+ * Buscar **APG Textos RGPD para formularios** en el buscador disponible en *Plugins -> Añadir nuevo* y pulsar el botón *Instalar ahora*.
+2. Activar el plugin a través del menú *Plugins* en el Panel de Administración de WordPress.
+3. Listo, ahora ya puedes disfrutar de él, y si te gusta y te resulta útil, hacer una [*donación*](https://artprojectgroup.es/tienda/donacion).
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+## Preguntas frecuentes
+### ¿Necesita configuración?
+La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+## Changelog
+### 0.1
+* Versión inicial.
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+## Traducciones
+* *English*: by [**Art Project Group**](https://artprojectgroup.es/) (default language).
+* *Español*: por [**Art Project Group**](https://artprojectgroup.es/).
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+## Soporte técnico
+Dado que **APG Textos RGPD para formularios** es totalmente gratuito, **Art Project Group** sólo proporciona el servicio de [**Soporte técnico**](https://artprojectgroup.es/tienda/ticket-de-soporte) previo pago. En ningún caso **Art Project Group** proporciona ningún tipo de soporte técnico gratuito.
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+## Donación
+¿Te ha gustado y te ha resultado útil **APG Textos RGPD para formularios** en tu sitio web? Te agradeceríamos una [pequeña donación](https://artprojectgroup.es/tienda/donacion) que nos ayudará a seguir mejorando este plugin y a crear más plugins totalmente gratuitos para toda la comunidad WordPress.
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+## Gracias
+* A todos los que lo usáis.
+* A todos los que ayudáis a mejorarlo.
+* A todos los que nos animáis con vuestros comentarios.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+¡Muchas gracias a todos!
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+## Servicios Externos
+Este plugin se conecta a la API de plugins de WordPress.org para obtener información sobre plugins.
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+Envía el enlace permanente del plugin cuando solicita datos.
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+Más información: https://wordpress.org/about/privacy/
