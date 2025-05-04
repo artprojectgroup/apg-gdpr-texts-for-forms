@@ -84,7 +84,7 @@ $tab            = 1;
 				<tr valign="top">
 					<th scope="row" class="titledesc"><label for="apg_rgpd[acceso]"> <?php  esc_attr_e( 'Description for ', 'apg-gdpr-texts-for-forms' ); esc_attr_e( 'Your rights', 'apg-gdpr-texts-for-forms' ); echo ":"; ?> </label></th>
 					<td class="forminp"><textarea name="apg_rgpd[acceso]" id="apg_rgpd[acceso]" class="large-text" rows="3" tabindex="<?php echo esc_attr( $tab++ ); ?>" placeholder="<?php esc_attr_e( 'Value for Treatment purposes description comments', 'apg-gdpr-texts-for-forms' ); ?>"><?php echo ( isset( $apg_rgpd_settings[ 'acceso' ] ) && ! empty( $apg_rgpd_settings[ 'acceso' ] ) ? wp_kses_post( $apg_rgpd_settings[ 'acceso' ] ) : esc_attr( $textos[ 'acceso' ] ) ); ?></textarea>
-						<p class="description" id="apg_rgpd[acceso]-description"><?php /* translators: Privacy. */ echo esc_attr( sprintf( html_entity_decode( esc_attr__( '<code>[privacy_policy]</code> will be automatically replaced by the link to the privacy page you have set up in %s.', 'apg-gdpr-texts-for-forms' ) ), '<a href="' . esc_url( admin_url( 'options-privacy.php' ) ) . '">' . esc_attr__( 'Privacy', 'apg-gdpr-texts-for-forms' ). '</a>' ) ); ?></p></td>
+						<p class="description" id="apg_rgpd[acceso]-description"><?php /* translators: Privacy. */ echo wp_kses_post( sprintf( html_entity_decode( esc_attr__( '<code>[privacy_policy]</code> will be automatically replaced by the link to the privacy page you have set up in %s.', 'apg-gdpr-texts-for-forms' ) ), '<a href="' . esc_url( admin_url( 'options-privacy.php' ) ) . '">' . esc_attr__( 'Privacy', 'apg-gdpr-texts-for-forms' ). '</a>' ) ); ?></p></td>
 				</tr>
 				<?php if ( get_default_comment_status() == 'open' || class_exists( 'woocommerce' ) ) : ?>
 				<tr valign="top">

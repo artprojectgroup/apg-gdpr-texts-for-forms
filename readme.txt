@@ -3,7 +3,7 @@ Contributors: artprojectgroup
 Tags: woocommerce, gdpr, contact form 7
 Requires at least: 5.0
 Tested up to: 6.9
-Stable tag: 0.1
+Stable tag: 0.2
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 5.6
@@ -75,12 +75,16 @@ The configuration is very simple since you will only have to customize the prede
 7. Screenshot of WooCommerce product review form.
 
 == Changelog ==
+= 0.2 =
+* Minor bug fixes.
+* Updated Spanish translation.
 = 0.1 =
 * Initial version.
 
 == Upgrade Notice ==
-= 0.1 =
-* Initial version.
+= 0.2 =
+* Minor bug fixes.
+* Updated Spanish translation.
 
 == Translations ==
 * *English*: by [**Art Project Group**](https://artprojectgroup.es/) (default language).

@@ -5,9 +5,9 @@ Tags: woocommerce, gdpr, contact form 7
 
 Requires at least: 5.0
 
-Tested up to: 6.8
+Tested up to: 6.9
 
-Stable tag: 0.1
+Stable tag: 0.2
 
 License: GNU General Public License v2 or later
 
@@ -76,6 +76,10 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
 ## Changelog
+### 0.2
+* Corrección de pequeños errores.
++ Actualización de la traducción al español.
+
 ### 0.1
 * Versión inicial.
 
