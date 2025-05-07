@@ -130,7 +130,7 @@ $tab            = 1;
 		</table>
 		<h2 class="title"> <?php esc_attr_e( 'Shortcode information', 'apg-gdpr-texts-for-forms' ); ?> </h2>
 		<div class="shortcode-desciption">
-			<p> <?php echo wp_kses_post( __( 'This plugin includes the shortcode <code>[rgpd]</code> that allows you to display these texts in any form. You can customize it with the <em>type</em> and <em>class</em> attributes.', 'apg-gdpr-texts-for-forms' ) ); ?> </p>
+			<p> <?php echo wp_kses_post( __( 'This plugin includes the shortcode <code>[apg_rgpd]</code> that allows you to display these texts in any form. You can customize it with the <em>type</em> and <em>class</em> attributes.', 'apg-gdpr-texts-for-forms' ) ); ?> </p>
 			<blockquote>
 				<p> <?php echo wp_kses_post( __( 'The <em>type</em> attribute can be used with these values:', 'apg-gdpr-texts-for-forms' ) ); ?> </p>
 				<ol>
@@ -138,9 +138,9 @@ $tab            = 1;
 					<li>woocommerce: <?php esc_attr_e( 'to display this text', 'apg-gdpr-texts-for-forms' ); echo esc_attr( " '$woocommerce'." ); ?> </li>
 				</ol>
 				<p> <?php echo wp_kses_post( __( 'The <em>class</em> attribute can be used to customize the appearance using custom CSS.', 'apg-gdpr-texts-for-forms' ) ); ?> </p>
-				<p> <?php esc_attr_e( 'Example of use:', 'apg-gdpr-texts-for-forms' ); ?> <code>[rgpd type="woocommerce" class="custom_class"]</code> </p>
+				<p> <?php esc_attr_e( 'Example of use:', 'apg-gdpr-texts-for-forms' ); ?> <code>[apg_rgpd type="woocommerce" class="custom_class"]</code> </p>
 			</blockquote>
-			<p> <?php echo wp_kses_post( __( 'Preview of the shortcode <code>[rgpd]</code>:', 'apg-gdpr-texts-for-forms' ), [ 'code' => [] ] ); ?> </p>
+			<p> <?php echo wp_kses_post( __( 'Preview of the shortcode <code>[apg_rgpd]</code>:', 'apg-gdpr-texts-for-forms' ), [ 'code' => [] ] ); ?> </p>
 			<?php echo wp_kses_post( apg_carga_texto_rgpd() ); apg_rgpd_enqueue_assets(); ?> </div>
 		<?php submit_button(); ?>
 	</form>

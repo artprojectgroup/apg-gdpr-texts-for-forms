@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: APG GDPR texts for forms
-Version: 0.2
+Version: 0.2.0.1
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios
 Description: Add GDPR texts for WordPress and WooCommerce forms.
 Author URI: https://artprojectgroup.es/
@@ -425,7 +425,7 @@ function apg_rgpd_shortcode( $atributos ) {
     
     return apg_carga_texto_rgpd( $atributos[ 'type' ], false, $atributos[ 'class' ] );
 }
-add_shortcode( 'rgpd', 'apg_rgpd_shortcode' );
+add_shortcode( 'apg_rgpd', 'apg_rgpd_shortcode' );
 
 //Hack para Contact Form 7
 add_filter( 'wpcf7_form_elements', 'do_shortcode' );
