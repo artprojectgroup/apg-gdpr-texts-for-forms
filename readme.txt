@@ -19,7 +19,6 @@ Add GDPR texts for WordPress and WooCommerce forms.
 = Features =
 * Fully customizable texts.
 * Includes the shortcode [privacy_policy] to add the link to the privacy page configured in the WordPress Privacy settings.
-* Fully customizable CSS.
 * Includes the shortcode [apg_rgpd] to be able to add the texts in any form.
 * Add legal texts in the WordPress comment form.
 * Fully compatible with Contact Form 7.
@@ -41,7 +40,7 @@ Add GDPR texts for WordPress and WooCommerce forms.
 **APG GDPR texts for forms** has been programmed to meet our own needs and those of our customers when implementing the GDPR on their websites.
 
 = More information =
-On our official website you can learn more about [**APG GDPR texts for forms**](https://artprojectgroup.es/tienda/wc-apg-cont4).
+On our official website you can learn more about [**APG GDPR texts for forms**](https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios).
 
 = Comments =
 Don’t forget to leave us your comment on:
@@ -51,7 +50,7 @@ Don’t forget to leave us your comment on:
 * [@artprojectgroup](https://twitter.com/artprojectgroup) on Twitter.
 
 = More plugins =
-Remember that you can find more [plugins for WordPress](https://artprojectgroup.es/plugins-para-wordpress) and more [plugins for WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) on [Art Project Group](https://artprojectgroup.es) and our profile on [WordPress](http://profiles.wordpress.org/artprojectgroup/).
+Remember that you can find more [plugins for WordPress](https://artprojectgroup.es/plugins-para-wordpress) and more [plugins for WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) on [Art Project Group](https://artprojectgroup.es) and our profile on [WordPress](https://profiles.wordpress.org/artprojectgroup/).
 
 == Installation ==
 1. You can:

@@ -17,9 +17,9 @@ WC requires at least: 5.6
 
 WC tested up to: 9.9
 
-License: GPLv3
+License: GNU General Public License v2 or later
 
-License URI: http://www.gnu.org/licenses/gpl-3.0.html
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 
@@ -29,7 +29,6 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 ### Características
 * Textos totalmente personalizables.
 * Incluye el shortcode [privacy_policy] para añadir el enlace a la página de privacidad configurada en las opciones de Privacidad de WordPress.
-* CSS totalmente personalizable.
 * Incluye el shortcode [apg_rgpd] para poder añadir los textos en cualquier formulario.
 * Añade los textos legales en el formulario de comentarios de WordPress.
 * Totalmente compatible con Contact Form 7.
@@ -51,7 +50,7 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 **APG Textos RGPD para formularios** ha sido programado para satisfacer nuestras propias necesidades y las de nuestros clientes a la hora de implementar el RGPD en sus sitios web.
 
 ### Más información
-En nuestro sitio web oficial puede obtener más información sobre [**APG Textos RGPD para formularios**](https://artprojectgroup.es/tienda/wc-apg-cont4). 
+En nuestro sitio web oficial puede obtener más información sobre [**APG Textos RGPD para formularios**](https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios). 
 
 ### Comentarios
 No olvides dejarnos tu comentario en:
@@ -61,7 +60,7 @@ No olvides dejarnos tu comentario en:
 * [@artprojectgroup](https://twitter.com/artprojectgroup) en Twitter.
 
 ### Más plugins
-Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgroup.es/plugins-para-wordpress) y más [plugins para WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) en [Art Project Group](https://artprojectgroup.es) y en nuestro perfil en [WordPress](http://profiles.wordpress.org/artprojectgroup/).
+Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgroup.es/plugins-para-wordpress) y más [plugins para WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) en [Art Project Group](https://artprojectgroup.es) y en nuestro perfil en [WordPress](https://profiles.wordpress.org/artprojectgroup/).
 
 ## Instalación
 1. Puedes:
