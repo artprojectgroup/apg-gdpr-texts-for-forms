@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: APG GDPR texts for forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-04-12 17:13+0000\n"
-"PO-Revision-Date: 2025-05-04 07:08+0000\n"
+"PO-Revision-Date: 2025-05-30 16:55+0000\n"
 "Last-Translator: Art Project Group\n"
 "Language-Team: Español\n"
 "Language: es_ES\n"
@@ -100,9 +100,9 @@ msgstr "Contacta con nosotros por "
 msgid "Contact with us:"
 msgstr "Contacta con nosotros:"
 
-#: includes/formulario.php:126
-msgid "Custom CSS"
-msgstr "CSS personalizado"
+#: includes/formulario.php:127
+msgid "CSS information"
+msgstr "Información sobre el CSS"
 
 #: includes/admin/funciones-apg.php:47
 msgid "DATA PROTECTION"
@@ -130,7 +130,7 @@ msgstr "Descripción para "
 msgid "Documentation and Support:"
 msgstr "Documentación y Soporte:"
 
-#: includes/formulario.php:141
+#: includes/formulario.php:142
 msgid "Example of use:"
 msgstr "Ejemplo de uso:"
 
@@ -221,9 +221,10 @@ msgstr "Por favor, configura la página de privacidad en %s"
 msgid "Please, rate %s:"
 msgstr "Por favor, valora %s:"
 
-#: includes/formulario.php:143
-msgid "Preview of the shortcode <code>[rgpd]</code>:"
-msgstr "Vista previa del shortcode <code>[rgpd]</code>:"
+#: includes/formulario.php:144
+#| msgid "Preview of the shortcode <code>[rgpd]</code>:"
+msgid "Preview of the shortcode <code>[apg_rgpd]</code>:"
+msgstr "Vista previa del shortcode <code>[apg_rgpd]</code>:"
 
 #: includes/formulario.php:87 includes/admin/funciones-apg.php:77
 msgid "Privacy"
@@ -246,7 +247,7 @@ msgstr "Ajustes"
 msgid "Settings of "
 msgstr "Ajustes de "
 
-#: includes/formulario.php:131
+#: includes/formulario.php:132
 msgid "Shortcode information"
 msgstr "Información sobre el shortcode"
 
@@ -258,7 +259,7 @@ msgstr "Soporte"
 msgid "Support of "
 msgstr "Soporte de "
 
-#: includes/formulario.php:140
+#: includes/formulario.php:141
 msgid ""
 "The <em>class</em> attribute can be used to customize the appearance using "
 "custom CSS."
@@ -266,19 +267,31 @@ msgstr ""
 "El atributo <em>class</em> se puede utilizar para personalizar la apariencia "
 "utilizando CSS personalizado."
 
-#: includes/formulario.php:135
+#: includes/formulario.php:136
 msgid "The <em>type</em> attribute can be used with these values:"
 msgstr "El atributo <em>type</em> puede utilizarse con estos valores:"
 
-#: includes/formulario.php:133
+#: includes/formulario.php:134
+#| msgid ""
+#| "This plugin includes the shortcode <code>[rgpd]</code> that allows you to "
+#| "display these texts in any form. You can customize it with the <em>"
+#| "type</em> and <em>class</em> attributes."
 msgid ""
-"This plugin includes the shortcode <code>[rgpd]</code> that allows you to "
-"display these texts in any form. You can customize it with the <em>type</em> "
-"and <em>class</em> attributes."
+"This plugin includes the shortcode <code>[apg_rgpd]</code> that allows you "
+"to display these texts in any form. You can customize it with the <em>"
+"type</em> and <em>class</em> attributes."
 msgstr ""
-"Este plugin incluye el shortcode <code>[rgpd]</code> que permite mostrar "
+"Este plugin incluye el shortcode <code>[apg_rgpd]</code> que permite mostrar "
 "estos textos de cualquier formulario. Puedes personalizarlo con los "
 "atributos  <em>type</em> y <em>class</em>."
+
+#: includes/formulario.php:129
+msgid ""
+"This plugin injects custom CSS when adding the legal texts. The following "
+"CSS is injected alongside the text:"
+msgstr ""
+"Este plugin inyecta CSS personalizado al añadir los textos legales. Este es "
+"el CSS que se inyecta junto al texto:"
 
 #: includes/formulario.php:30 includes/formulario.php:34
 #: includes/formulario.php:35
@@ -289,7 +302,7 @@ msgstr "Título"
 msgid "Title description"
 msgstr "Descripción del título"
 
-#: includes/formulario.php:137 includes/formulario.php:138
+#: includes/formulario.php:138 includes/formulario.php:139
 msgid "to display this text"
 msgstr "para mostrar este texto"
 

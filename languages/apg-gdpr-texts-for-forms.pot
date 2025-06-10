@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: APG GDPR texts for forms\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-05-04 04:26+0000\n"
+"POT-Creation-Date: 2025-05-30 16:54+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -95,8 +95,8 @@ msgstr ""
 msgid "Contact with us:"
 msgstr ""
 
-#: includes/formulario.php:126
-msgid "Custom CSS"
+#: includes/formulario.php:127
+msgid "CSS information"
 msgstr ""
 
 #: includes/admin/funciones-apg.php:47
@@ -125,7 +125,7 @@ msgstr ""
 msgid "Documentation and Support:"
 msgstr ""
 
-#: includes/formulario.php:141
+#: includes/formulario.php:142
 msgid "Example of use:"
 msgstr ""
 
@@ -207,8 +207,8 @@ msgstr ""
 msgid "Please, rate %s:"
 msgstr ""
 
-#: includes/formulario.php:143
-msgid "Preview of the shortcode <code>[rgpd]</code>:"
+#: includes/formulario.php:144
+msgid "Preview of the shortcode <code>[apg_rgpd]</code>:"
 msgstr ""
 
 #: includes/formulario.php:87 includes/admin/funciones-apg.php:77
@@ -232,7 +232,7 @@ msgstr ""
 msgid "Settings of "
 msgstr ""
 
-#: includes/formulario.php:131
+#: includes/formulario.php:132
 msgid "Shortcode information"
 msgstr ""
 
@@ -244,21 +244,27 @@ msgstr ""
 msgid "Support of "
 msgstr ""
 
-#: includes/formulario.php:140
+#: includes/formulario.php:141
 msgid ""
 "The <em>class</em> attribute can be used to customize the appearance using "
 "custom CSS."
 msgstr ""
 
-#: includes/formulario.php:135
+#: includes/formulario.php:136
 msgid "The <em>type</em> attribute can be used with these values:"
 msgstr ""
 
-#: includes/formulario.php:133
+#: includes/formulario.php:134
 msgid ""
-"This plugin includes the shortcode <code>[rgpd]</code> that allows you to "
-"display these texts in any form. You can customize it with the <em>type</em> "
-"and <em>class</em> attributes."
+"This plugin includes the shortcode <code>[apg_rgpd]</code> that allows you "
+"to display these texts in any form. You can customize it with the <em>"
+"type</em> and <em>class</em> attributes."
+msgstr ""
+
+#: includes/formulario.php:129
+msgid ""
+"This plugin injects custom CSS when adding the legal texts. The following "
+"CSS is injected alongside the text:"
 msgstr ""
 
 #: includes/formulario.php:30 includes/formulario.php:34
@@ -270,7 +276,7 @@ msgstr ""
 msgid "Title description"
 msgstr ""
 
-#: includes/formulario.php:137 includes/formulario.php:138
+#: includes/formulario.php:138 includes/formulario.php:139
 msgid "to display this text"
 msgstr ""
 

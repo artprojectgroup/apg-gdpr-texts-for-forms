@@ -1,16 +1,17 @@
 <?php
 /*
 Plugin Name: APG GDPR texts for forms
-Version: 0.2.0.1
+Version: 0.3
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios
 Description: Add GDPR texts for WordPress and WooCommerce forms.
 Author URI: https://artprojectgroup.es/
 Author: Art Project Group
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Requires at least: 5.0
 Tested up to: 6.9
 WC requires at least: 5.6
-WC tested up to: 9.7
+WC tested up to: 9.9
 
 Text Domain: apg-gdpr-texts-for-forms
 Domain Path: /languages
@@ -25,7 +26,7 @@ defined( 'ABSPATH' ) || exit;
 
 //Definimos constantes
 define( 'DIRECCION_apg_rgpd', plugin_basename( __FILE__ ) );
-define( 'APG_RGPD_VERSION', '0.1' );
+define( 'VERSION_apg_rgpd', '0.3' );
 
 //Funciones generales de APG
 include_once( 'includes/admin/funciones-apg.php' );
@@ -103,19 +104,10 @@ function apg_rgpd_enqueue_assets() {
     $cabecera   = "<strong>" . esc_attr( $textos[ 'titulo' ] ) . ":</strong> " . esc_attr( $textos[ 'conformidad' ] ) . ":";
     
     //Registra el  CSS
-    wp_register_style(
-        'apg-rgpd-style',
-        false
-    );
+    wp_register_style( 'apg-rgpd-style', false, [], VERSION_apg_rgpd );
     
     //Registra el JavaScript
-    wp_register_script(
-        'apg-rgpd-script',
-        false,
-        [ 'jquery' ],
-        APG_RGPD_VERSION,
-        true
-    );
+    wp_register_script( 'apg-rgpd-script', false, [ 'jquery' ], VERSION_apg_rgpd, true );
     
     //Encola
     wp_enqueue_style( 'apg-rgpd-style' );
@@ -172,6 +164,7 @@ function apg_valida_comentario() {
     //Variables
     $textos = apg_rgpd_dame_textos();
 	
+    // phpcs:ignore WordPress.Security.NonceVerification.Missing -- No se puede usar nonce en este contexto controlado
     if ( ! isset( $_POST[ 'privacy' ] ) || $_POST[ 'privacy' ] != "privacy-key" ) {
 		wp_die(
 			'<p><strong>Error</strong>: ' . esc_attr( $textos[ 'validacion' ] ) . '</p>',
@@ -218,6 +211,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || ( is_multisite() && is
         //Variables
         $textos = apg_rgpd_dame_textos();
 
+        // phpcs:ignore WordPress.Security.NonceVerification.Missing -- No se puede usar nonce en este contexto controlado
         if ( ! isset( $_POST[ 'privacy' ] ) || $_POST[ 'privacy' ] != "privacy-key" ) {
             $validation_errors = new WP_Error( 'failed_verification', esc_attr( $textos[ 'validacion' ] ) );
         }
@@ -248,6 +242,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || ( is_multisite() && is
         //Variables
         $textos = apg_rgpd_dame_textos();
 
+        // phpcs:ignore WordPress.Security.NonceVerification.Missing -- No se puede usar nonce en este contexto controlado
         if ( is_checkout() && ( ! isset( $_POST[ 'privacy' ] ) || $_POST[ 'privacy' ] != "privacy-key" ) ) {
             wc_add_notice( esc_attr( $textos[ 'validacion' ] ), 'error' );
         }
@@ -262,13 +257,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || ( is_multisite() && is
             $cabecera   = "<strong>" . esc_attr( $textos[ 'titulo' ] ) . ":</strong> " . esc_attr( $textos[ 'conformidad' ] ) . ":";
 
             //Registra el JavaScript
-            wp_register_script(
-                'apg-rgpd-script-checkout',
-                false,
-                [ 'jquery' ],
-                APG_RGPD_VERSION,
-                true
-            );
+            wp_register_script( 'apg-rgpd-script-checkout', false, [ 'jquery' ], VERSION_apg_rgpd, true );
 
             //Añade el JavaScript en línea
             $js = "
@@ -306,13 +295,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || ( is_multisite() && is
             $textos     = apg_rgpd_dame_textos();
 
             //Registra el JavaScript
-            wp_register_script(
-                'apg-rgpd-script-blocks',
-                plugin_dir_url( DIRECCION_apg_rgpd ) . 'assets/js/rgpd.js',
-                [ 'jquery', 'wc-blocks-checkout' ],
-                APG_RGPD_VERSION,
-                true
-            );
+            wp_register_script( 'apg-rgpd-script-blocks', plugin_dir_url( DIRECCION_apg_rgpd ) . 'assets/js/rgpd.js', [ 'jquery', 'wc-blocks-checkout' ], VERSION_apg_rgpd, true );
             
             $checkbox   = apg_carga_texto_rgpd( 'woocommerce', true ) .
             '<div id="privacy-policy-checkbox" class="wc-block-components-checkbox">
@@ -337,18 +320,6 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) || ( is_multisite() && is
             add_action( 'wp_enqueue_scripts', 'apg_rgpd_checkout_block' );
         } 
     } );
-
-    //Valida el formulario de bloques
-    function apg_rgpd_valida_checkout_bloques( WP_Error $errors, $fields, $group ) {
-        if ( WC_Blocks_Utils::has_block_in_page( wc_get_page_id( 'checkout' ), 'woocommerce/checkout' ) ) {
-            //Variables
-            $textos = apg_rgpd_dame_textos();
-            if ( empty( $fields[ 'privacy_policy_checkbox' ] ) ) {
-                $errors->add( 'privacy_policy_error', esc_attr( $textos[ 'validacion' ] ) );
-            }
-        }
-    }    
-    add_action( 'woocommerce_blocks_validate_location_order_fields', 'apg_rgpd_valida_checkout_bloques', 10, 3 );
 }
 
 //Borrar cuenta en Mi cuenta
@@ -374,13 +345,7 @@ add_action( 'woocommerce_edit_account_form_end', 'apg_rgpd_boton_borra_cuenta', 
 //Registra y pone en cola el JavaScript para Borrar cuenta
 function apg_rgpd_enqueue_cuenta_script( $textos ) {
     //Registra el JavaScript
-    wp_register_script(
-        'apg-rgpd-cuenta',
-        false,
-        [ 'jquery' ],
-        APG_RGPD_VERSION,
-        true
-    );
+    wp_register_script( 'apg-rgpd-cuenta', false, [ 'jquery' ], VERSION_apg_rgpd, true );
 
     //Añade el JavaScript en línea
     $js = "
@@ -407,11 +372,12 @@ function apg_rgpd_borra_cuenta() {
                 require_once ABSPATH . 'wp-admin/includes/user.php';
             }
             wp_delete_user( get_current_user_id() );
-            wp_redirect( home_url() );
-            die();
+            wp_safe_redirect( home_url() );
+            exit;
         }
     } else {
-        wp_redirect( wc_get_page_permalink( 'myaccount' ) );
+        wp_safe_redirect( wc_get_page_permalink( 'myaccount' ) );
+        exit;
     }
 }
 add_action( 'woocommerce_api_' . strtolower( 'wc-delete-account' ), 'apg_rgpd_borra_cuenta' );

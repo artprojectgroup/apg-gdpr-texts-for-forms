@@ -2,18 +2,14 @@
 //Igual no deberías poder abrirme
 defined( 'ABSPATH' ) || exit;
 
-//Carga la librería Plugin Update Checker
-require WP_PLUGIN_DIR . "/" . dirname( DIRECCION_apg_rgpd ) . '/vendor/autoload.php';
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
-
 //CSS predeterminado
 $apg_rgpd_css   = '
 /* APG GDPR texts for forms */
-.RGPD {
+.RGPD li {
 	font-size: 70%;
 }
 .RGPD .datos {
-	font-size: 100%!important;
+	font-size: 100%;
 }
 .RGPD .datos > span {
 	cursor: pointer;
@@ -35,7 +31,7 @@ function apg_rgpd_textos() {
         'soporte' 		=> 'https://artprojectgroup.es/tienda/soporte-tecnico',
         'plugin_url' 	=> 'https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios', 
         'ajustes' 		=> 'options-general.php?page=apg-gdpr-texts-for-forms', 
-        //'puntuacion' 	=> 'https://wordpress.org/support/view/plugin-reviews/apg-gdpr-texts-for-forms'
+        'puntuacion' 	=> 'https://wordpress.org/support/view/plugin-reviews/apg-gdpr-texts-for-forms'
     ];    
 }
 
@@ -61,21 +57,19 @@ function apg_rgpd_dame_textos() {
     ];
 }
 
-//Comprueba si existe la página de privacidad
-function apg_rgpd_inicia_textos() {
-	if ( empty( get_privacy_policy_url() ) ) {
-        add_action( 'admin_notices', 'apg_rgpd_requiere_pagina' );
-    }
-}
-add_action( 'init','apg_rgpd_inicia_textos' );
-
 //Muestra mensaje de error si no existe la página de privacidad
 function apg_rgpd_requiere_pagina() {
-    //Variables
-    $apg_rgpd   = apg_rgpd_textos();
-		
-	echo '<div class="notice notice-error is-dismissible" id="wc-apg-nifcifnie-field"><h3>' . esc_attr( $apg_rgpd[ 'plugin' ] ) . '</h3><h4>' . /* translators: Privacy option. */ sprintf( esc_attr__( 'Please configure the privacy page under %s', 'apg-gdpr-texts-for-forms' ), '<a href="' . esc_url( admin_url( 'options-privacy.php' ) ) . '">' . esc_attr__( 'Privacy', 'apg-gdpr-texts-for-forms' ) . '</a> and make sure it\'s published before setting up this plugin.' ) . '</h4></div>';
+	if ( empty( get_privacy_policy_url() ) ) {
+        //Variables
+        $apg_rgpd   = apg_rgpd_textos();
+
+        echo '<div class="notice notice-error is-dismissible" id="wc-apg-nifcifnie-field"><h3>' . esc_attr( $apg_rgpd[ 'plugin' ] ) . '</h3><h4>';
+        /* translators: Privacy option. */
+        echo sprintf( esc_attr__( 'Please configure the privacy page under %s', 'apg-gdpr-texts-for-forms' ), '<a href="' . esc_url( admin_url( 'options-privacy.php' ) ) . '">' . esc_attr__( 'Privacy', 'apg-gdpr-texts-for-forms' ) . '</a> and make sure it\'s published before setting up this plugin.' );
+        echo '</h4></div>';
+    }
 }
+add_action( 'admin_notices', 'apg_rgpd_requiere_pagina' );
 
 //Enlaces adicionales personalizados
 function apg_rgpd_enlaces( $enlaces, $archivo ) {
@@ -116,7 +110,6 @@ add_filter( "plugin_action_links_$plugin", 'apg_rgpd_enlace_de_ajustes' );
 
 //Obtiene toda la información sobre el plugin
 function apg_rgpd_plugin( $nombre ) {
-    return;
     //Variables
     $apg_rgpd   = apg_rgpd_textos();
 
@@ -151,7 +144,7 @@ function apg_rgpd_estilo() {
         $request_uri = sanitize_text_field( wp_unslash( $_SERVER[ 'REQUEST_URI' ] ) );
 
         if ( strpos( $request_uri, 'apg-gdpr-texts-for-forms' ) !== false || strpos( $request_uri, 'plugins.php' ) !== false ) {
-            wp_register_style( 'apg_rgpd_hoja_de_estilo', plugins_url( 'assets/css/style.css', DIRECCION_apg_rgpd ) ); //Carga la hoja de estilo
+            wp_register_style( 'apg_rgpd_hoja_de_estilo', plugins_url( 'assets/css/style.css', DIRECCION_apg_rgpd ), [], VERSION_apg_rgpd ); //Carga la hoja de estilo
             wp_enqueue_style( 'apg_rgpd_hoja_de_estilo' ); //Carga la hoja de estilo global
         }
         
@@ -169,11 +162,4 @@ function apg_rgpd_estilo() {
 }
 add_action( 'admin_enqueue_scripts', 'apg_rgpd_estilo' );
 
-//Actualiza el plugin
-function apg_rgpd_actualizacion() {
-    //Carga la librería Plugin Update Checker
-    $myUpdateChecker = PucFactory::buildUpdateChecker( 'https://gitlab.com/artprojectgroup/apg-gdpr-texts-for-forms/', WP_PLUGIN_DIR . '/' . DIRECCION_apg_rgpd, 'apg-gdpr-texts-for-forms' );
-    $myUpdateChecker->getVcsApi()->enableReleaseAssets();
-}
-add_action( 'admin_init', 'apg_rgpd_actualizacion' );
 

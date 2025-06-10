@@ -7,7 +7,7 @@ Requires at least: 5.0
 
 Tested up to: 6.9
 
-Stable tag: 0.2.1
+Stable tag: 0.3
 
 License: GNU General Public License v2 or later
 
@@ -15,7 +15,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 WC requires at least: 5.6
 
-WC tested up to: 9.7
+WC tested up to: 9.9
 
 License: GPLv3
 
@@ -76,6 +76,9 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
 ## Changelog
+### 0.3
+* Corrección de pequeños errores.
+
 ### 0.2.0.1
 * Sustitución del shortcode [rgpd] por [apg_rgpd].
 
