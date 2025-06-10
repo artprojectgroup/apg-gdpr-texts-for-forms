@@ -50,7 +50,7 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 **APG Textos RGPD para formularios** ha sido programado para satisfacer nuestras propias necesidades y las de nuestros clientes a la hora de implementar el RGPD en sus sitios web.
 
 ### Más información
-En nuestro sitio web oficial puede obtener más información sobre [**APG Textos RGPD para formularios**](https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios). 
+En nuestro sitio web oficial puedes obtener más información sobre [**APG Textos RGPD para formularios**](https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios). 
 
 ### Comentarios
 No olvides dejarnos tu comentario en:
