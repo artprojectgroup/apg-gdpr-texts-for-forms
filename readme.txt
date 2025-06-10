@@ -78,7 +78,7 @@ The configuration is very simple since you will only have to customize the prede
 = 0.3 =
 * Minor bug fixes.
 = 0.2.0.1 =
-• Replacement of the [rgpd] shortcode with [apg_rgpd].
+* Replacement of the [rgpd] shortcode with [apg_rgpd].
 = 0.2 =
 * Minor bug fixes.
 * Updated Spanish translation.

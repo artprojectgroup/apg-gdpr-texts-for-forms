@@ -84,7 +84,7 @@ La configuración es muy sencilla ya que sólo tendrás que personalizar los tex
 
 ### 0.2
 * Corrección de pequeños errores.
-+ Actualización de la traducción al español.
+* Actualización de la traducción al español.
 
 ### 0.1
 * Versión inicial.
