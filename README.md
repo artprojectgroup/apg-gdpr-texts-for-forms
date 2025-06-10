@@ -65,7 +65,7 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 
 ## Instalación
 1. Puedes:
- * Subir la carpeta `apg-rgpd` al directorio `/wp-content/plugins/` vía FTP. 
+ * Subir la carpeta `apg-gdpr-texts-for-forms` al directorio `/wp-content/plugins/` vía FTP. 
  * Subir el archivo ZIP completo vía *Plugins -> Añadir nuevo -> Subir* en el Panel de Administración de tu instalación de WordPress.
  * Buscar **APG Textos RGPD para formularios** en el buscador disponible en *Plugins -> Añadir nuevo* y pulsar el botón *Instalar ahora*.
 2. Activar el plugin a través del menú *Plugins* en el Panel de Administración de WordPress.

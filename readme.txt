@@ -55,7 +55,7 @@ Remember that you can find more [plugins for WordPress](https://artprojectgroup.
 
 == Installation ==
 1. You can:
- * Upload the folder `wc-apg-cont4` to the directory `/wp-content/plugins/` via FTP. 
+ * Upload the folder `apg-gdpr-texts-for-forms` to the directory `/wp-content/plugins/` via FTP. 
  * Upload the full ZIP file via *Plugins -> Add New -> Upload* in the Administration Panel of your WordPress installation.
  * Search **APG GDPR texts for forms** in the search engine available on *Plugins -> Add New* and press *Install Now* button.
 2. Activate the plugin through the *Plugins* menu in the WordPress Administration Panel.
