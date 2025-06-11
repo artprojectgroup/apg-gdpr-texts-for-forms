@@ -73,17 +73,17 @@ function apg_carga_texto_rgpd( $tipo = 'contact', $checkout = false, $clase = ''
     //Texto común
     $rgpd       = '<div class="RGPD' . $clase . '">';
     $rgpd       .= '<p class="datos' . $checkout . '"><strong>' . esc_attr( $textos[ 'titulo' ] ) . ':</strong> ' . esc_attr( $textos[ 'conformidad' ] ) . ': <span>(+)</span></p>';
-    $rgpd       .= '<ul class="informacion' . $checkout . '"><li><strong>' . esc_attr( $textos[ 'responsable' ] ) . ':</strong>' . esc_attr( $textos[ 'empresa' ] )  . '.</li>';
+    $rgpd       .= '<ul class="informacion' . $checkout . '"><li><strong>' . esc_attr( $textos[ 'responsable' ] ) . ': </strong>' . esc_attr( $textos[ 'empresa' ] )  . '.</li>';
     //Cambia la línea según el tipo de formulario
     if ( $tipo == 'comments' ) {
-        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ':</strong> ' . esc_attr( $textos[ 'comentarios' ] ) . '</li>';
+        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ': </strong>' . esc_attr( $textos[ 'comentarios' ] ) . '</li>';
     } elseif ( $tipo == 'woocommerce' ) {
-        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ':</strong> ' . esc_attr( $textos[ 'woocommerce' ] ) . '</li>';
+        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ': </strong>' . esc_attr( $textos[ 'woocommerce' ] ) . '</li>';
     } elseif ( $tipo == 'contact' ) {
-        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ':</strong> ' . esc_attr( $textos[ 'contacto' ] ) . '</li>';
+        $rgpd   .= '<li><strong>' . esc_attr( $textos[ 'fines' ] ) . ': </strong>' . esc_attr( $textos[ 'contacto' ] ) . '</li>';
     }
     //Texto común
-    $rgpd       .= '<li><strong>' . esc_attr( $textos[ 'derechos' ] ) . ':</strong> ' . apg_rgpd_reemplaza_enlace( esc_attr( $textos[ 'acceso' ] ) ) . '</li></ul>';
+    $rgpd       .= '<li><strong>' . esc_attr( $textos[ 'derechos' ] ) . ': </strong>' . apg_rgpd_reemplaza_enlace( esc_attr( $textos[ 'acceso' ] ) ) . '</li></ul>';
 	$rgpd		.= '</div>';
 
     return $rgpd;
