@@ -6,7 +6,7 @@ defined( 'ABSPATH' ) || exit;
 $apg_rgpd_css   = '
 /* APG GDPR texts for forms */
 .RGPD li {
-	font-size: 70%;
+	font-size: 80%;
 }
 .RGPD .datos {
 	font-size: 100%;
