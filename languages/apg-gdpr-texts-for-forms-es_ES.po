@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: APG GDPR texts for forms\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-04-12 17:13+0000\n"
-"PO-Revision-Date: 2026-01-07 20:11+0000\n"
+"PO-Revision-Date: 2026-01-07 20:13+0000\n"
 "Last-Translator: Art Project Group\n"
 "Language-Team: Español\n"
 "Language: es_ES\n"
@@ -249,7 +249,7 @@ msgstr "Nombre de la empresa/persona física"
 
 #: includes/formulario.php:64
 msgid "None"
-msgstr "Ninguno"
+msgstr "Ninguna"
 
 #. Plugin name.
 #: includes/formulario.php:35
