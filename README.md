@@ -7,7 +7,7 @@ Requires at least: 5.0
 
 Tested up to: 7.0
 
-Stable tag: 0.8.1
+Stable tag: 0.9.0
 
 License: GNU General Public License v2 or later
 
@@ -15,7 +15,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 WC requires at least: 5.6
 
-WC tested up to: 10.6.0
+WC tested up to: 10.8.0
 
 License: GNU General Public License v2 or later
 
@@ -77,6 +77,10 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
 ## Changelog
+### 0.9.0
+* Añadida opción para mostrar u ocultar el bloque de información RGPD. Si está desactivada, solo se muestra el checkbox de aceptación sin textos, CSS ni JavaScript.
+* Corregida la inicialización de Select2 en la página de ajustes: usa SelectWoo si WooCommerce está activo, el Select2 incluido en WordPress si está disponible, o el CDN de jsDelivr como último recurso.
+
 ### 0.8.1
 * Corregido un conflicto con wpDiscuz omitiendo la inyección y validación de campos RGPD de APG en comentarios cuando se usan los campos de consentimiento de wpDiscuz.
 
@@ -132,3 +136,9 @@ Este plugin se conecta a la API de plugins de WordPress.org para obtener informa
 Envía el enlace permanente del plugin cuando solicita datos.
 
 Más información: https://wordpress.org/about/privacy/
+
+Este plugin puede cargar la librería Select2 desde el CDN de jsDelivr en el panel de administración, y únicamente cuando WooCommerce no está activo y WordPress no dispone de una copia local de Select2. En ese caso, la dirección IP del administrador se envía a los servidores de jsDelivr exclusivamente para servir el archivo.
+
+Este recurso solo se carga en el panel de administración de WordPress y nunca se carga para los visitantes del sitio.
+
+Política de privacidad de jsDelivr: https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net

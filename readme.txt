@@ -3,11 +3,11 @@ Contributors: artprojectgroup
 Tags: woocommerce, gdpr, contact form 7
 Requires at least: 5.0
 Tested up to: 7.0
-Stable tag: 0.8.1
+Stable tag: 0.9.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 WC requires at least: 5.6
-WC tested up to: 10.6.0
+WC tested up to: 10.8.0
 License: GNU General Public License v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,6 +76,9 @@ The configuration is very simple since you will only have to customize the prede
 7. Screenshot of WooCommerce product review form.
 
 == Changelog ==
+= 0.9.0 =
+* Added option to show or hide the GDPR information block. When disabled, only the acceptance checkbox is displayed, without text, CSS or JavaScript.
+* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or falls back to jsDelivr CDN as a last resort.
 = 0.8.1 =
 * Fixed a conflict with wpDiscuz by skipping APG GDPR comment-field injection and validation when wpDiscuz agreement fields are used.
 = 0.8.0 =
@@ -100,8 +103,9 @@ The configuration is very simple since you will only have to customize the prede
 * Initial version.
 
 == Upgrade Notice ==
-= 0.8.1 =
-* Fixed a conflict with wpDiscuz by skipping APG GDPR comment-field injection and validation when wpDiscuz agreement fields are used.
+= 0.9.0 =
+* Added option to show or hide the GDPR information block. When disabled, only the acceptance checkbox is displayed, without text, CSS or JavaScript.
+* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or falls back to jsDelivr CDN as a last resort.
 
 == Translations ==
 * *English*: by [**Art Project Group**](https://artprojectgroup.es/) (default language).
@@ -126,3 +130,9 @@ This plugin connects to the WordPress.org Plugins API to fetch plugin informatio
 It sends the plugin slug when requesting data.
 
 More info: https://wordpress.org/about/privacy/
+
+This plugin may load the Select2 library from the jsDelivr CDN in the administration panel, and only when WooCommerce is not active and WordPress does not provide a local copy of Select2. In that case, the administrator's IP address is sent to jsDelivr servers solely to serve the file.
+
+This resource is only loaded in the WordPress administration panel and is never loaded for site visitors.
+
+jsDelivr privacy policy: https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net
