@@ -79,7 +79,7 @@ La configuración es muy sencilla ya que sólo tendrás que personalizar los tex
 ## Changelog
 ### 0.9.0
 * Añadida opción para mostrar u ocultar el bloque de información RGPD. Si está desactivada, solo se muestra el checkbox de aceptación sin textos, CSS ni JavaScript.
-* Corregida la inicialización de Select2 en la página de ajustes: usa SelectWoo si WooCommerce está activo, el Select2 incluido en WordPress si está disponible, o el CDN de jsDelivr como último recurso.
+* Corregida la inicialización de Select2 en la página de ajustes: usa SelectWoo si WooCommerce está activo, el Select2 incluido en WordPress si está disponible, o el Select2 4.0.13 incluido localmente como último recurso.
 
 ### 0.8.1
 * Corregido un conflicto con wpDiscuz omitiendo la inyección y validación de campos RGPD de APG en comentarios cuando se usan los campos de consentimiento de wpDiscuz.
@@ -137,8 +137,4 @@ Envía el enlace permanente del plugin cuando solicita datos.
 
 Más información: https://wordpress.org/about/privacy/
 
-Este plugin puede cargar la librería Select2 desde el CDN de jsDelivr en el panel de administración, y únicamente cuando WooCommerce no está activo y WordPress no dispone de una copia local de Select2. En ese caso, la dirección IP del administrador se envía a los servidores de jsDelivr exclusivamente para servir el archivo.
-
-Este recurso solo se carga en el panel de administración de WordPress y nunca se carga para los visitantes del sitio.
-
-Política de privacidad de jsDelivr: https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net
+Este plugin incluye la librería Select2 (versión 4.0.13) de forma local y la utiliza en el panel de administración únicamente cuando WooCommerce no está activo y WordPress no dispone de su propia copia. No se realizan peticiones externas para cargar esta librería.

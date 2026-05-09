@@ -226,18 +226,14 @@ function apg_rgpd_estilo() {
 				$select_handle = 'selectWoo';
 			} else {
 				if ( ! wp_script_is( 'select2', 'registered' ) ) {
-					wp_register_script( 'select2', 'https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/js/select2.min.js', array( 'jquery' ), '4.0.13', true );
+					wp_register_script( 'select2', plugins_url( 'assets/js/select2.min.js', DIRECCION_apg_rgpd ), array( 'jquery' ), '4.0.13', true );
 				}
 				$select_handle = 'select2';
 			}
 			wp_enqueue_script( $select_handle );
 
 			if ( ! wp_style_is( 'select2', 'registered' ) ) {
-				if ( defined( 'WC_PLUGIN_FILE' ) ) {
-					wp_register_style( 'select2', plugin_dir_url( WC_PLUGIN_FILE ) . 'assets/css/select2.css', array(), WC_VERSION );
-				} else {
-					wp_register_style( 'select2', 'https://cdn.jsdelivr.net/npm/select2@4.0.13/dist/css/select2.min.css', array(), '4.0.13' );
-				}
+				wp_register_style( 'select2', plugins_url( 'assets/css/select2.min.css', DIRECCION_apg_rgpd ), array(), '4.0.13' );
 			}
 			wp_enqueue_style( 'select2' );
 

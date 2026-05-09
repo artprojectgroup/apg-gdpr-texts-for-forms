@@ -78,7 +78,7 @@ The configuration is very simple since you will only have to customize the prede
 == Changelog ==
 = 0.9.0 =
 * Added option to show or hide the GDPR information block. When disabled, only the acceptance checkbox is displayed, without text, CSS or JavaScript.
-* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or falls back to jsDelivr CDN as a last resort.
+* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or the locally bundled Select2 4.0.13 as a last resort.
 = 0.8.1 =
 * Fixed a conflict with wpDiscuz by skipping APG GDPR comment-field injection and validation when wpDiscuz agreement fields are used.
 = 0.8.0 =
@@ -105,7 +105,7 @@ The configuration is very simple since you will only have to customize the prede
 == Upgrade Notice ==
 = 0.9.0 =
 * Added option to show or hide the GDPR information block. When disabled, only the acceptance checkbox is displayed, without text, CSS or JavaScript.
-* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or falls back to jsDelivr CDN as a last resort.
+* Fixed Select2 initialization in the settings page: uses SelectWoo when WooCommerce is active, the WordPress bundled Select2 when available, or the locally bundled Select2 4.0.13 as a last resort.
 
 == Translations ==
 * *English*: by [**Art Project Group**](https://artprojectgroup.es/) (default language).
@@ -131,8 +131,4 @@ It sends the plugin slug when requesting data.
 
 More info: https://wordpress.org/about/privacy/
 
-This plugin may load the Select2 library from the jsDelivr CDN in the administration panel, and only when WooCommerce is not active and WordPress does not provide a local copy of Select2. In that case, the administrator's IP address is sent to jsDelivr servers solely to serve the file.
-
-This resource is only loaded in the WordPress administration panel and is never loaded for site visitors.
-
-jsDelivr privacy policy: https://www.jsdelivr.com/terms/privacy-policy-jsdelivr-net
+This plugin bundles the Select2 library (version 4.0.13) locally and uses it in the administration panel only when WooCommerce is not active and WordPress does not provide its own copy. No external requests are made to load this library.
