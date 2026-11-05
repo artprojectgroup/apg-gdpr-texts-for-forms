@@ -4,7 +4,7 @@ Tags: woocommerce, gdpr, contact form 7
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.0
+Stable tag: 1.2.1
 WC requires at least: 5.6
 WC tested up to: 11.2.1
 License: GNU General Public License v3 or later
@@ -34,29 +34,29 @@ Add GDPR texts for WordPress and WooCommerce forms.
 * Contextual help inside the plugin, in the *Help* tab of the settings screen, with one panel per block and a link to the full documentation.
 
 = Translations =
-* Español ([**Art Project Group**](https://artprojectgroup.es/)).
-* English ([**Art Project Group**](https://artprojectgroup.es/)).
+* Español ([**Art Project Group**](https://artprojectgroup.com/)).
+* English ([**Art Project Group**](https://artprojectgroup.com/)).
 
 = Technical support =
-**Art Project Group** offers [**Technical support**](https://artprojectgroup.es/tienda/soporte-tecnico) to configure or install ***APG GDPR texts for forms***.
+**Art Project Group** offers [**Technical support**](https://artprojectgroup.com/shop/technical-support) to configure or install ***APG GDPR texts for forms***.
 
 = Origin =
 **APG GDPR texts for forms** has been programmed to meet our own needs and those of our customers when implementing the GDPR on their websites.
 
 = More information =
-On our official website you can learn more about [**APG GDPR texts for forms**](https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios).
+On our official website you can learn more about [**APG GDPR texts for forms**](https://artprojectgroup.com/wordpress-plugins/apg-gdpr-texts-for-forms).
 
-You can also read the [full documentation](https://artprojectgroup.es/documentacion/apg-textos-rgpd-para-formularios), with every setting explained one by one.
+You can also read the [full documentation](https://artprojectgroup.com/documentation/apg-gdpr-texts-for-forms), with every setting explained one by one.
 
 = Comments =
 Don’t forget to leave us your comment on:
 
-* [APG GDPR texts for forms](https://artprojectgroup.es/plugins-para-wordpress/apg-gdpr-texts-for-forms) on Art Project Group.
+* [APG GDPR texts for forms](https://artprojectgroup.com/wordpress-plugins/apg-gdpr-texts-for-forms) on Art Project Group.
 * [Art Project Group](https://www.facebook.com/artprojectgroup) on Facebook.
 * [@artprojectgroup](https://x.com/artprojectgroup) on X.
 
 = More plugins =
-Remember that you can find more [plugins for WordPress](https://artprojectgroup.es/plugins-para-wordpress) and more [plugins for WooCommerce](https://artprojectgroup.es/plugins-para-woocommerce) on [Art Project Group](https://artprojectgroup.es) and our profile on [WordPress](https://profiles.wordpress.org/artprojectgroup/).
+Remember that you can find more [plugins for WordPress](https://artprojectgroup.com/wordpress-plugins) and more [plugins for WooCommerce](https://artprojectgroup.com/woocommerce-plugins) on [Art Project Group](https://artprojectgroup.com) and our profile on [WordPress](https://profiles.wordpress.org/artprojectgroup/).
 
 == Installation ==
 1. You can:
@@ -64,7 +64,7 @@ Remember that you can find more [plugins for WordPress](https://artprojectgroup.
  * Upload the full ZIP file via *Plugins -> Add New -> Upload* in the Administration Panel of your WordPress installation.
  * Search **APG GDPR texts for forms** in the search engine available on *Plugins -> Add New* and press *Install Now* button.
 2. Activate the plugin through the *Plugins* menu in the WordPress Administration Panel.
-3. Ready, now you can enjoy it, and if you like it and find it useful, make a [*donation*](https://artprojectgroup.es/tienda/donacion).
+3. Ready, now you can enjoy it, and if you like it and find it useful, make a [*donation*](https://artprojectgroup.com/shop/donation).
 
 == Frequently asked questions ==
 = Is configuration needed? =
@@ -80,6 +80,8 @@ The configuration is very simple since you will only have to customize the prede
 7. Screenshot of WooCommerce product review form.
 
 == Changelog ==
+= 1.2.1 =
+* The links to the website, the documentation, the donation and the support now open in the language of whoever is looking at the screen.
 = 1.2.0 =
 * New contextual help on the settings screen, with one panel per block and a link to the full documentation.
 * Fixed: the information block never opened at the checkout, because it was opened and closed by the same click.
@@ -134,14 +136,14 @@ The configuration is very simple since you will only have to customize the prede
 * The appearance of the information block can now be configured from the settings page. Your current look is kept unless you change it.
 
 == Translations ==
-* *English*: by [**Art Project Group**](https://artprojectgroup.es/) (default language).
-* *Español*: por [**Art Project Group**](https://artprojectgroup.es/).
+* *English*: by [**Art Project Group**](https://artprojectgroup.com/) (default language).
+* *Español*: por [**Art Project Group**](https://artprojectgroup.com/).
 
 == Support ==
-Since **APG GDPR texts for forms** is totally free, **Art Project Group** only provides payment [**Technical Support**](https://artprojectgroup.es/tienda/soporte-tecnico) service. In no case does **Art Project Group** provide any kind of free technical support.
+Since **APG GDPR texts for forms** is totally free, **Art Project Group** only provides payment [**Technical Support**](https://artprojectgroup.com/shop/technical-support) service. In no case does **Art Project Group** provide any kind of free technical support.
 
 == Donation ==
-Did you like and find **APG GDPR texts for forms** useful on your website? We would appreciate a [small donation](https://artprojectgroup.es/tienda/donacion) that will help us to continue improving this plugin and create more plugins totally free for the entire WordPress community.
+Did you like and find **APG GDPR texts for forms** useful on your website? We would appreciate a [small donation](https://artprojectgroup.com/shop/donation) that will help us to continue improving this plugin and create more plugins totally free for the entire WordPress community.
 
 == Thanks ==
 * To all of you who use it.
