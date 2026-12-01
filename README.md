@@ -62,6 +62,8 @@ En nuestro sitio web oficial puedes obtener más información sobre [**APG Texto
 
 Tienes la [documentación completa](https://artprojectgroup.es/documentacion/apg-textos-rgpd-para-formularios), con cada ajuste explicado uno a uno.
 
+Y puedes probarlo ya en la [demo](https://demos.artprojectgroup.es/apg-gdpr-texts-for-forms/): un WordPress completo que se abre en tu propio navegador, con el plugin ya instalado y configurado.
+
 ### Comentarios
 
 No olvides dejarnos tu comentario en:
