@@ -164,6 +164,16 @@ class APG_RGPD_Help {
 				),
 			),
 
+			'consents'  => array(
+				'title' => __( 'Consent log', 'apg-gdpr-texts-for-forms' ),
+				'items' => array(
+					__( 'Each acceptance of the checkbox is recorded where it belongs: in the comment, in the customer who registers from My account, or in the order of the checkout, both the classic one and the Checkout block. Forms built with other plugins keep their own acceptance field and are not recorded here.', 'apg-gdpr-texts-for-forms' ),
+					__( 'Text versions', 'apg-gdpr-texts-for-forms' )            => __( 'the plugin keeps a literal copy of every set of texts that has been shown, including the privacy policy address. When you change a text, the next consent gets a new version and the earlier ones keep pointing to theirs. With WPML each language has its own version.', 'apg-gdpr-texts-for-forms' ),
+					__( 'Export consent log (CSV)', 'apg-gdpr-texts-for-forms' ) => __( 'downloads one row per consent with the date and time in UTC, the form, the comment, customer or order it belongs to, the email, the version and the exact text shown. Cells that a spreadsheet could read as a formula are neutralised.', 'apg-gdpr-texts-for-forms' ),
+					__( 'When uninstalling', 'apg-gdpr-texts-for-forms' )        => __( 'the consents and the text versions are kept, because they are your proof that the visitor accepted.', 'apg-gdpr-texts-for-forms' ),
+				),
+			),
+
 			'shortcode' => array(
 				'title' => __( 'The shortcode', 'apg-gdpr-texts-for-forms' ),
 				'items' => array(

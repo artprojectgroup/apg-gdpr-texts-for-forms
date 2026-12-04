@@ -2,21 +2,21 @@
 # This file is distributed under the GNU General Public License v3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: APG GDPR texts for forms 1.1.0\n"
+"Project-Id-Version: APG GDPR texts for forms 1.3.0\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-gdpr-texts-for-forms\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-09-30T18:43:52+00:00\n"
+"POT-Creation-Date: 2026-12-02T08:30:57+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: apg-gdpr-texts-for-forms\n"
 
 #. Plugin Name of the plugin
 #: apg-gdpr-texts-for-forms.php
-#: includes/admin/funciones-apg.php:154
+#: includes/admin/funciones-apg.php:158
 msgid "APG GDPR texts for forms"
 msgstr ""
 
@@ -40,44 +40,45 @@ msgstr ""
 msgid "https://artprojectgroup.es/"
 msgstr ""
 
-#: apg-gdpr-texts-for-forms.php:149
+#: apg-gdpr-texts-for-forms.php:150
 msgid "Adaptation to GDPR"
 msgstr ""
 
-#: apg-gdpr-texts-for-forms.php:241
-#: apg-gdpr-texts-for-forms.php:248
+#: apg-gdpr-texts-for-forms.php:249
+#: apg-gdpr-texts-for-forms.php:256
 msgid "Privacy Policy"
 msgstr ""
 
-#: apg-gdpr-texts-for-forms.php:426
+#: apg-gdpr-texts-for-forms.php:446
 msgid "Comment Submission Failure"
 msgstr ""
 
-#: apg-gdpr-texts-for-forms.php:479
-#: apg-gdpr-texts-for-forms.php:535
+#: apg-gdpr-texts-for-forms.php:499
+#: apg-gdpr-texts-for-forms.php:632
 msgid "required"
 msgstr ""
 
-#: apg-gdpr-texts-for-forms.php:667
+#: apg-gdpr-texts-for-forms.php:726
 msgid "Whether the customer has accepted the privacy policy."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:181
+#: includes/admin/funciones-apg.php:186
 msgid "DATA PROTECTION"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:182
+#: includes/admin/funciones-apg.php:187
 msgid "In accordance with data protection regulations, we provide you with the following processing information"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:183
+#: includes/admin/funciones-apg.php:188
 #: includes/formulario.php:146
 #: includes/formulario.php:152
 #: includes/formulario.php:154
 msgid "Responsible"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:185
+#: includes/admin/funciones-apg.php:190
+#: includes/clases/class-apg-rgpd-help.php:132
 #: includes/formulario.php:164
 #: includes/formulario.php:170
 #: includes/formulario.php:172
@@ -90,19 +91,20 @@ msgstr ""
 msgid "Treatment purposes"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:186
+#: includes/admin/funciones-apg.php:191
 msgid "blog subscription management and comment moderation."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:187
+#: includes/admin/funciones-apg.php:192
 msgid "order processing or service activation, as well as related information."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:188
+#: includes/admin/funciones-apg.php:193
 msgid "to respond to queries or any type of request made by the user through any of the forms of contact that are made available on the website. Sending communications about products or services (with your consent)."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:189
+#: includes/admin/funciones-apg.php:194
+#: includes/clases/class-apg-rgpd-help.php:133
 #: includes/formulario.php:198
 #: includes/formulario.php:204
 #: includes/formulario.php:206
@@ -111,93 +113,455 @@ msgid "Your rights"
 msgstr ""
 
 #. translators: Privacy Policy.
-#: includes/admin/funciones-apg.php:194
+#: includes/admin/funciones-apg.php:199
 #, php-format
 msgid "access, rectification, portability, deletion, limitation and opposition. More information about the treatment in the %s."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:197
+#: includes/admin/funciones-apg.php:202
 msgid "I accept the processing of my data for the purposes described."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:198
+#: includes/admin/funciones-apg.php:203
 msgid "You must accept the Privacy Policy."
 msgstr ""
 
-#: includes/admin/funciones-apg.php:199
+#: includes/admin/funciones-apg.php:204
 msgid "Delete account"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:200
+#: includes/admin/funciones-apg.php:205
 msgid "Are you sure you want to delete your account? Remember that this action is irreversible."
 msgstr ""
 
 #. translators: 1: Privacy settings link. 2: Plugin settings link.
-#: includes/admin/funciones-apg.php:230
+#: includes/admin/funciones-apg.php:235
 #, php-format
 msgid "Please configure the privacy page under %1$s or set a page/URL in %2$s."
 msgstr ""
 
 #. translators: Privacy.
-#: includes/admin/funciones-apg.php:231
+#: includes/admin/funciones-apg.php:236
 #: includes/formulario.php:220
 #: includes/formulario.php:224
 msgid "Privacy"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:232
+#: includes/admin/funciones-apg.php:237
 msgid "this plugin"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:253
+#: includes/admin/funciones-apg.php:258
 #: includes/cuadro-informacion.php:19
 msgid "Make a donation by "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:255
+#: includes/admin/funciones-apg.php:260
 #: includes/cuadro-informacion.php:31
 msgid "Follow us on "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:256
+#: includes/admin/funciones-apg.php:261
 #: includes/cuadro-informacion.php:37
 msgid "More plugins on "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:257
+#: includes/admin/funciones-apg.php:262
 #: includes/cuadro-informacion.php:45
 msgid "Contact us by "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:276
+#: includes/admin/funciones-apg.php:281
 msgid "Settings of "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:276
+#: includes/admin/funciones-apg.php:281
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/funciones-apg.php:277
+#: includes/admin/funciones-apg.php:282
 msgid "Support of "
 msgstr ""
 
-#: includes/admin/funciones-apg.php:277
+#: includes/admin/funciones-apg.php:282
 #: includes/cuadro-informacion.php:51
 msgid "Support"
 msgstr ""
 
 #. translators: Plugin name.
 #. translators: %s is the plugin name (e.g., APG GDPR texts for forms).
-#: includes/admin/funciones-apg.php:319
-#: includes/admin/funciones-apg.php:334
+#: includes/admin/funciones-apg.php:324
+#: includes/admin/funciones-apg.php:339
 #: includes/cuadro-informacion.php:59
 #, php-format
 msgid "Please, rate %s:"
 msgstr ""
 
 #. translators: Plugin name.
-#: includes/admin/funciones-apg.php:319
+#: includes/admin/funciones-apg.php:324
 msgid "Unknown rating"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:51
+msgid "More help"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:52
+msgid "Full documentation"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:100
+msgid "What this does"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:102
+msgid "The plugin adds to your forms the data protection information the GDPR requires, and the acceptance checkbox that goes with it, without you having to touch a single template."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:103
+msgid "It reaches the native comment form, the WooCommerce registration form, the checkout —both the classic one and the Checkout block— and anywhere else you place its shortcode. The acceptance is checked on the server too, not only in the browser."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:104
+msgid "Everything on this screen is wording"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:104
+msgid "the texts come filled in with a sensible default, and what you write here replaces it. Read them before you publish: only you know what your site does with the data it collects."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:109
+#: includes/formulario.php:64
+msgid "Privacy Policy link"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:111
+msgid "The block ends with a link to your privacy policy, which is what makes the information complete. This block only appears when WordPress has no privacy page set under Settings > Privacy: with one set, that is the one used and there is nothing to choose here."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:112
+#: includes/formulario.php:70
+msgid "Select a page"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:112
+msgid "the page to link to when the site setting is not available."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:113
+#: includes/formulario.php:98
+msgid "Custom URL"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:113
+msgid "an address outside this site, which takes priority over the page chosen above. Only shown after choosing Custom page."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:118
+msgid "The information block"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:120
+msgid "What the visitor sees: one line that opens and closes, and under it who is responsible, what the data is used for and what rights they have."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:121
+msgid "Show information block"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:121
+msgid "unticked, only the acceptance checkbox is shown, and the block, its stylesheet and its script are not loaded at all. For a site that already states this somewhere else."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:122
+#: includes/formulario.php:128
+#: includes/formulario.php:134
+#: includes/formulario.php:136
+msgid "Title"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:122
+msgid "the heading in bold at the start of the line, DATA PROTECTION by default."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:123
+#: includes/formulario.php:140
+#: includes/formulario.php:142
+msgid "Title description"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:123
+msgid "the rest of that line, the one that ends with the (+) that opens the block."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:128
+msgid "Who, what for and which rights"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:130
+msgid "The three entries of the block. Each one has a label, which is the word in bold, and a text next to it."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:131
+msgid "Responsible / Company or Individual"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:131
+msgid "who answers for the data. The name of the site is used until you write your own."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:132
+msgid "what the data is used for, with one text per form: Comments, WooCommerce and Default. The Comments one only appears when comments are open on this site, and the WooCommerce one only with WooCommerce installed."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:133
+msgid "what the visitor can ask for. Write [privacy_policy] where the link to your privacy policy should go and the plugin puts it there."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:138
+msgid "Checkbox and validation"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:140
+msgid "The acceptance itself. It is required, and it is checked on the server as well as in the browser, so turning JavaScript off or posting straight to the API does not get around it."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:141
+msgid "Label for checkbox"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:141
+msgid "what the visitor reads next to the box they have to tick."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:142
+msgid "Description for validation"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:142
+msgid "the error shown when somebody sends the form without ticking it."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:147
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:149
+msgid "These two only appear with WooCommerce installed. They are the wording of the account deletion button that the plugin adds to My account, for the customer to exercise their right to erasure themselves."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:150
+msgid "Label for account deletion"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:150
+msgid "what the button says at the end of the account details form."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:151
+msgid "Description for deletion confirmation"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:151
+msgid "the question asked before deleting. Deleting is final and takes the customer's content with it, so this is the last chance to stop it. The button is never shown to an administrator."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:156
+msgid "CSS"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:158
+msgid "Four fields instead of a box to write CSS in, so that nothing typed here can become an arbitrary rule. The screen shows below exactly the stylesheet they produce."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:159
+#: includes/formulario.php:279
+msgid "Header size"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:159
+msgid "the size of the line that opens and closes the block. 100% by default."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:160
+#: includes/formulario.php:289
+msgid "Information text size"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:160
+msgid "the size of what is inside once it is open. 80% by default."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:161
+#: includes/formulario.php:299
+msgid "Text colour"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:161
+msgid "empty, the block inherits the colour of your theme, which is what keeps it readable on a dark one."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:162
+#: includes/formulario.php:308
+msgid "Top spacing"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:162
+msgid "the gap between the block and whatever is above it. Empty, none is added."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:163
+msgid "Units"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:163
+msgid "the sizes accept %, px, em, rem, pt, vw, vh, ch and ex. A number on its own means % in the sizes and px in the spacing, and anything else is discarded and falls back to the default."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:168
+#: includes/formulario.php:372
+msgid "Consent log"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:170
+msgid "Each acceptance of the checkbox is recorded where it belongs: in the comment, in the customer who registers from My account, or in the order of the checkout, both the classic one and the Checkout block. Forms built with other plugins keep their own acceptance field and are not recorded here."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:171
+msgid "Text versions"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:171
+msgid "the plugin keeps a literal copy of every set of texts that has been shown, including the privacy policy address. When you change a text, the next consent gets a new version and the earlier ones keep pointing to theirs. With WPML each language has its own version."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:172
+#: includes/formulario.php:378
+msgid "Export consent log (CSV)"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:172
+msgid "downloads one row per consent with the date and time in UTC, the form, the comment, customer or order it belongs to, the email, the version and the exact text shown. Cells that a spreadsheet could read as a formula are neutralised."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:173
+msgid "When uninstalling"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:173
+msgid "the consents and the text versions are kept, because they are your proof that the visitor accepted."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:178
+msgid "The shortcode"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:180
+msgid "For any other form: a contact form, a newsletter form, one built with a page builder. The screen shows a live preview of it under its description."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:181
+msgid "the information block, with the Default purposes text."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:182
+msgid "type"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:182
+msgid "which purposes text to use: comments, woocommerce, or contact, which is the default. An unknown value falls back to contact."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:183
+msgid "class"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:183
+msgid "an extra CSS class on the block, to style that one differently."
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:184
+msgid "Contact Form 7"
+msgstr ""
+
+#: includes/clases/class-apg-rgpd-help.php:184
+msgid "works out of the box: the plugin makes its forms expand shortcodes, so the block can be placed straight in the form."
+msgstr ""
+
+#: includes/consentimientos.php:36
+#: includes/formulario.php:177
+#: includes/formulario.php:179
+msgid "Comments"
+msgstr ""
+
+#: includes/consentimientos.php:40
+msgid "WooCommerce registration"
+msgstr ""
+
+#: includes/consentimientos.php:44
+msgid "Checkout"
+msgstr ""
+
+#: includes/consentimientos.php:48
+msgid "Checkout block"
+msgstr ""
+
+#: includes/consentimientos.php:226
+msgid "You do not have permission to export the consent log."
+msgstr ""
+
+#: includes/consentimientos.php:246
+msgid "Date (UTC)"
+msgstr ""
+
+#: includes/consentimientos.php:247
+msgid "Form"
+msgstr ""
+
+#: includes/consentimientos.php:248
+msgid "Reference"
+msgstr ""
+
+#: includes/consentimientos.php:249
+msgid "Email"
+msgstr ""
+
+#: includes/consentimientos.php:250
+msgid "Text version"
+msgstr ""
+
+#: includes/consentimientos.php:251
+msgid "Text shown"
+msgstr ""
+
+#: includes/consentimientos.php:252
+msgid "Text fingerprint (SHA-256)"
+msgstr ""
+
+#. translators: %d: comment ID.
+#: includes/consentimientos.php:287
+#, php-format
+msgid "Comment #%d"
+msgstr ""
+
+#. translators: 1: user ID, 2: user login.
+#: includes/consentimientos.php:318
+#, php-format
+msgid "User #%1$d (%2$s)"
+msgstr ""
+
+#. translators: %s: order number.
+#: includes/consentimientos.php:405
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: includes/consentimientos.php:445
+msgid "Not recorded: consent given before version 1.3.0 of the plugin."
+msgstr ""
+
+#: includes/consentimientos.php:449
+msgid "Not available: the stored version does not match its fingerprint."
 msgstr ""
 
 #: includes/cuadro-informacion.php:17
@@ -230,14 +594,6 @@ msgstr ""
 msgid "Add the legal texts to adapt WordPress and WooCommerce to the GDPR."
 msgstr ""
 
-#: includes/formulario.php:64
-msgid "Privacy Policy link"
-msgstr ""
-
-#: includes/formulario.php:70
-msgid "Select a page"
-msgstr ""
-
 #: includes/formulario.php:74
 msgid "None"
 msgstr ""
@@ -248,10 +604,6 @@ msgstr ""
 
 #: includes/formulario.php:92
 msgid "Choose a page to use as the Privacy Policy link when the site setting is not available."
-msgstr ""
-
-#: includes/formulario.php:98
-msgid "Custom URL"
 msgstr ""
 
 #: includes/formulario.php:101
@@ -278,12 +630,6 @@ msgstr ""
 msgid "If disabled, only the acceptance checkbox will be shown, without the GDPR information block, CSS or JavaScript."
 msgstr ""
 
-#: includes/formulario.php:128
-#: includes/formulario.php:134
-#: includes/formulario.php:136
-msgid "Title"
-msgstr ""
-
 #: includes/formulario.php:136
 #: includes/formulario.php:142
 #: includes/formulario.php:154
@@ -293,11 +639,6 @@ msgstr ""
 #: includes/formulario.php:194
 #: includes/formulario.php:270
 msgid "Value for "
-msgstr ""
-
-#: includes/formulario.php:140
-#: includes/formulario.php:142
-msgid "Title description"
 msgstr ""
 
 #: includes/formulario.php:152
@@ -323,11 +664,6 @@ msgstr ""
 #: includes/formulario.php:250
 #: includes/formulario.php:268
 msgid "Description for "
-msgstr ""
-
-#: includes/formulario.php:177
-#: includes/formulario.php:179
-msgid "Comments"
 msgstr ""
 
 #: includes/formulario.php:192
@@ -390,10 +726,6 @@ msgstr ""
 msgid "deletion confirmation"
 msgstr ""
 
-#: includes/formulario.php:279
-msgid "Header size"
-msgstr ""
-
 #: includes/formulario.php:283
 msgid "Size of the line that opens and closes the information block."
 msgstr ""
@@ -403,24 +735,12 @@ msgstr ""
 msgid "You can use %, px, em, rem, pt, vw, vh, ch or ex. Without a unit, % is assumed."
 msgstr ""
 
-#: includes/formulario.php:289
-msgid "Information text size"
-msgstr ""
-
 #: includes/formulario.php:293
 msgid "Size of the text that appears once the information block is unfolded."
 msgstr ""
 
-#: includes/formulario.php:299
-msgid "Text colour"
-msgstr ""
-
 #: includes/formulario.php:303
 msgid "Leave it empty to inherit the colour of your theme."
-msgstr ""
-
-#: includes/formulario.php:308
-msgid "Top spacing"
 msgstr ""
 
 #: includes/formulario.php:312
@@ -468,194 +788,6 @@ msgstr ""
 msgid "Preview of the shortcode <code>[apg_rgpd]</code>:"
 msgstr ""
 
-#: includes/clases/class-apg-rgpd-help.php
-msgid "More help"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Full documentation"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "What this does"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The plugin adds to your forms the data protection information the GDPR requires, and the acceptance checkbox that goes with it, without you having to touch a single template."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "It reaches the native comment form, the WooCommerce registration form, the checkout —both the classic one and the Checkout block— and anywhere else you place its shortcode. The acceptance is checked on the server too, not only in the browser."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Everything on this screen is wording"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the texts come filled in with a sensible default, and what you write here replaces it. Read them before you publish: only you know what your site does with the data it collects."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The block ends with a link to your privacy policy, which is what makes the information complete. This block only appears when WordPress has no privacy page set under Settings > Privacy: with one set, that is the one used and there is nothing to choose here."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the page to link to when the site setting is not available."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "an address outside this site, which takes priority over the page chosen above. Only shown after choosing Custom page."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The information block"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "What the visitor sees: one line that opens and closes, and under it who is responsible, what the data is used for and what rights they have."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Show information block"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "unticked, only the acceptance checkbox is shown, and the block, its stylesheet and its script are not loaded at all. For a site that already states this somewhere else."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the heading in bold at the start of the line, DATA PROTECTION by default."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the rest of that line, the one that ends with the (+) that opens the block."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Who, what for and which rights"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The three entries of the block. Each one has a label, which is the word in bold, and a text next to it."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Responsible / Company or Individual"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "who answers for the data. The name of the site is used until you write your own."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "what the data is used for, with one text per form: Comments, WooCommerce and Default. The Comments one only appears when comments are open on this site, and the WooCommerce one only with WooCommerce installed."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "what the visitor can ask for. Write [privacy_policy] where the link to your privacy policy should go and the plugin puts it there."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Checkbox and validation"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The acceptance itself. It is required, and it is checked on the server as well as in the browser, so turning JavaScript off or posting straight to the API does not get around it."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Label for checkbox"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "what the visitor reads next to the box they have to tick."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Description for validation"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the error shown when somebody sends the form without ticking it."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "These two only appear with WooCommerce installed. They are the wording of the account deletion button that the plugin adds to My account, for the customer to exercise their right to erasure themselves."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Label for account deletion"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "what the button says at the end of the account details form."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Description for deletion confirmation"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the question asked before deleting. Deleting is final and takes the customer's content with it, so this is the last chance to stop it. The button is never shown to an administrator."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Four fields instead of a box to write CSS in, so that nothing typed here can become an arbitrary rule. The screen shows below exactly the stylesheet they produce."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the size of the line that opens and closes the block. 100% by default."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the size of what is inside once it is open. 80% by default."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "empty, the block inherits the colour of your theme, which is what keeps it readable on a dark one."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the gap between the block and whatever is above it. Empty, none is added."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "Units"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the sizes accept %, px, em, rem, pt, vw, vh, ch and ex. A number on its own means % in the sizes and px in the spacing, and anything else is discarded and falls back to the default."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "The shortcode"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "For any other form: a contact form, a newsletter form, one built with a page builder. The screen shows a live preview of it under its description."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "the information block, with the Default purposes text."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "type"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "which purposes text to use: comments, woocommerce, or contact, which is the default. An unknown value falls back to contact."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "class"
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "an extra CSS class on the block, to style that one differently."
-msgstr ""
-
-#: includes/clases/class-apg-rgpd-help.php
-msgid "works out of the box: the plugin makes its forms expand shortcodes, so the block can be placed straight in the form."
+#: includes/formulario.php:375
+msgid "Every acceptance given in the comments, the WooCommerce registration and the checkout is recorded with its date and time in UTC and the version of the texts that was shown. Changing the texts creates a new version, so earlier consents still say what they said when they were given."
 msgstr ""

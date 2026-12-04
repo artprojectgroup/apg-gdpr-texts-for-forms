@@ -9,7 +9,7 @@ Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
 
-Stable tag: 1.2.1
+Stable tag: 1.3.0
 
 WC requires at least: 5.6
 
@@ -39,7 +39,10 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 - Añade los textos legales en el formulario de valoración de producto de WooCommerce.
 - Añade los textos legales en el formulario de Finalizar compra de WooCommerce.
 - Añade un botón para borrar la cuenta en el formulario de Detalles de la cuenta de WooCommerce.
-- Valida la aceptación de la privacidad en el servidor y deja constancia de ella en el pedido de WooCommerce.
+- Valida la aceptación de la privacidad en el servidor.
+- Registro de consentimientos: cada aceptación en comentarios, registro y Finalizar compra de WooCommerce queda guardada con su fecha en UTC y la versión de los textos mostrados.
+- Textos legales versionados: cambiarlos no altera lo que dicen los consentimientos anteriores.
+- Exporta el registro de consentimientos a CSV, protegido contra la inyección de fórmulas en hojas de cálculo.
 - Apariencia personalizable del bloque de información: tamaños, color y separación.
 - Ayuda contextual dentro del plugin, en la pestaña _Ayuda_ de la pantalla de ajustes, con un panel por cada bloque y enlace a la documentación completa.
 
@@ -92,6 +95,12 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
 ## Changelog
+
+### 1.3.0
+- Nuevo registro de consentimientos: los comentarios, las valoraciones de producto, el registro de WooCommerce y Finalizar compra clásico también dejan constancia de la aceptación, no sólo el bloque Finalizar compra.
+- Nuevas versiones de los textos: cada consentimiento apunta a una copia literal de lo que se mostró, así que cambiar los textos ya no altera lo que dicen los consentimientos anteriores.
+- Nueva exportación del registro a CSV en la pantalla de ajustes, con fecha y hora en UTC, formulario, correo, versión y texto exacto, protegida contra la inyección de fórmulas.
+- Corregido: el bloque Finalizar compra fallaba con «Crear una cuenta» marcado, pidiendo una aceptación de la privacidad que ya se había dado.
 
 ### 1.2.1
 - Los enlaces a la web, a la documentación, a la donación y al soporte se abren en el idioma de quien mira la pantalla.

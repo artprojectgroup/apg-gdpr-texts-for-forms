@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: APG GDPR texts for forms
-Version: 1.2.1
+Version: 1.3.0
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios
 Description: Add GDPR texts for WordPress and WooCommerce forms.
 Author URI: https://artprojectgroup.es/
@@ -9,7 +9,6 @@ Author: Art Project Group
 License: GNU General Public License v3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.0
-Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 5.6
 WC tested up to: 11.2.1
@@ -26,10 +25,13 @@ defined( 'ABSPATH' ) || exit;
 
 // Definimos constantes.
 define( 'DIRECCION_apg_rgpd', plugin_basename( __FILE__ ) );
-define( 'VERSION_apg_rgpd', '1.2.1' );
+define( 'VERSION_apg_rgpd', '1.3.0' );
 
 // Funciones generales de APG.
 require_once __DIR__ . '/includes/admin/funciones-apg.php';
+
+// Versiones de los textos, registro de consentimientos y exportación.
+require_once __DIR__ . '/includes/consentimientos.php';
 
 /**
  * Carga el dominio de traducción del plugin desde la carpeta de idiomas propia.
@@ -432,10 +434,10 @@ function apg_valida_comentario() {
 	/*
 	 * Los comentarios nativos son públicos y el núcleo no emite ningún nonce para ellos:
 	 * wp-comments-post.php:25 llama a wp_handle_comment_submission( wp_unslash( $_POST ) ) y es
-	 * esa función la que dispara pre_comment_on_post (wp-includes/comment.php:4086). No hay nonce
+	 * esa función la que dispara pre_comment_on_post (wp-includes/comment.php:4189 en WordPress 7.2). No hay nonce
 	 * que verificar, de modo que la supresión siguiente es inevitable, no una comodidad.
 	 */
-	// phpcs:ignore WordPress.Security.NonceVerification.Missing -- pre_comment_on_post no tiene nonce en el núcleo: wp-comments-post.php:25 -> wp-includes/comment.php:4086.
+	// phpcs:ignore WordPress.Security.NonceVerification.Missing -- pre_comment_on_post no tiene nonce en el núcleo: wp-comments-post.php:25 -> wp_handle_comment_submission(), wp-includes/comment.php:4189 (WP 7.2).
 	$privacidad = isset( $_POST['privacy'] ) ? sanitize_text_field( wp_unslash( $_POST['privacy'] ) ) : '';
 
 	if ( 'privacy-key' !== $privacidad ) {
@@ -509,20 +511,28 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
      * @return WP_Error Errores de validación (puede estar vacío).
      */
 	function apg_rgpd_valida_registro( $validation_errors, $username, $email ) {
-		// Variables.
-		$textos = apg_rgpd_dame_textos();
-
 		/*
 		 * woocommerce_registration_errors nace en wc_create_new_customer()
 		 * (woocommerce/includes/wc-user-functions.php:134), a la que se llama desde siete contextos
 		 * distintos: formulario de Mi cuenta, alta durante Finalizar compra clásico, Store API,
-		 * confirmación de pedido por bloques, avisos de stock y el data store de clientes. Sólo el
-		 * primero lleva el nonce woocommerce-register, así que verificarlo aquí rompería el resto.
+		 * confirmación de pedido por bloques, avisos de stock y el data store de clientes. La casilla
+		 * sólo se pinta en los dos primeros, así que sólo se exige en ellos.
+		 *
+		 * Antes se exigía en todos, y el bloque Finalizar compra con «Crear una cuenta» fallaba
+		 * siempre: la Store API no envía $_POST['privacy'] —su aceptación viaja en las extensiones y
+		 * la valida apg_rgpd_valida_checkout_bloques()—, de modo que el pedido se rechazaba aunque
+		 * el cliente hubiera marcado la casilla. Saltarse la comprobación quitando el nonce no
+		 * sirve: los dos formularios verifican el suyo antes de llegar a crear el cliente.
 		 */
-		// phpcs:ignore WordPress.Security.NonceVerification.Missing -- El filtro nace en woocommerce/includes/wc-user-functions.php:134, común a flujos con y sin nonce.
-		$privacidad = isset( $_POST['privacy'] ) ? sanitize_text_field( wp_unslash( $_POST['privacy'] ) ) : '';
+		$aceptacion = apg_rgpd_aceptacion_woocommerce();
+		if ( '' === $aceptacion['formulario'] ) {
+			return $validation_errors;
+		}
 
-		if ( 'privacy-key' !== $privacidad ) {
+		// Variables.
+		$textos = apg_rgpd_dame_textos();
+
+		if ( ! $aceptacion['acepta'] ) {
 			// Se acumula el error en lugar de sustituir el WP_Error recibido: reemplazarlo descartaba
 			// los errores propios de WooCommerce (email ya registrado, contraseña débil...).
 			if ( ! is_wp_error( $validation_errors ) ) {
@@ -535,6 +545,78 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 		return $validation_errors;
 	}
 	add_filter( 'woocommerce_registration_errors', 'apg_rgpd_valida_registro', 10, 3 );
+
+	/**
+	 * Aceptación de la casilla en los formularios de WooCommerce donde la pinta el plugin: el
+	 * registro de Mi cuenta y Finalizar compra clásico.
+	 *
+	 * El formulario se reconoce por su nonce, y la casilla sólo se lee después de haberlo
+	 * verificado, en esta misma función. Se aceptan los mismos campos que acepta WooCommerce:
+	 * woocommerce-register-nonce o _wpnonce en el registro (WC_Form_Handler::process_registration(),
+	 * woocommerce/includes/class-wc-form-handler.php:1359-1360), y
+	 * woocommerce-process-checkout-nonce o _wpnonce en Finalizar compra
+	 * (WC_Checkout::process_checkout()). Sin un nonce válido de uno de los dos, la petición viene
+	 * de otro sitio —la Store API, un alta desde la administración— y no hay casilla que mirar.
+	 *
+	 * @return array array( 'formulario' => 'registration'|'checkout'|'', 'acepta' => bool ).
+	 */
+	function apg_rgpd_aceptacion_woocommerce() {
+		$resultado = array(
+			'formulario' => '',
+			'acepta'     => false,
+		);
+
+		$nonces = array(
+			'registration' => array( 'woocommerce-register', 'woocommerce-register-nonce' ),
+			'checkout'     => array( 'woocommerce-process_checkout', 'woocommerce-process-checkout-nonce' ),
+		);
+
+		$respaldo = isset( $_REQUEST['_wpnonce'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['_wpnonce'] ) ) : '';
+
+		foreach ( $nonces as $formulario => $nonce ) {
+			$valor = isset( $_REQUEST[ $nonce[1] ] ) ? sanitize_text_field( wp_unslash( $_REQUEST[ $nonce[1] ] ) ) : $respaldo;
+
+			if ( '' !== $valor && wp_verify_nonce( $valor, $nonce[0] ) ) {
+				$resultado['formulario'] = $formulario;
+				break;
+			}
+		}
+
+		if ( '' === $resultado['formulario'] ) {
+			return $resultado;
+		}
+
+		$privacidad          = isset( $_POST['privacy'] ) ? sanitize_text_field( wp_unslash( $_POST['privacy'] ) ) : '';
+		$resultado['acepta'] = 'privacy-key' === $privacidad;
+
+		return $resultado;
+	}
+
+	/**
+	 * Deja constancia de la aceptación en el cliente que se registra desde Mi cuenta.
+	 *
+	 * El alta durante Finalizar compra no se apunta aquí: esa aceptación queda en el pedido, y
+	 * apuntarla también en el cliente daría dos filas para un mismo consentimiento.
+	 *
+	 * @param int $cliente_id ID del cliente recién creado.
+	 * @return void
+	 */
+	function apg_rgpd_registra_consentimiento_cliente( $cliente_id ) {
+		$aceptacion = apg_rgpd_aceptacion_woocommerce();
+		if ( 'registration' !== $aceptacion['formulario'] || ! $aceptacion['acepta'] ) {
+			return;
+		}
+
+		/*
+		 * update_user_option() y no update_user_meta(): los usuarios son de toda la red, y en un
+		 * multisitio el consentimiento se da en un sitio concreto. Con el prefijo de cada sitio, el
+		 * administrador de un subsitio no ve en su exportación lo que se aceptó en otro.
+		 */
+		foreach ( apg_rgpd_datos_consentimiento( 'woocommerce_registration' ) as $clave => $valor ) {
+			update_user_option( $cliente_id, $clave, $valor );
+		}
+	}
+	add_action( 'woocommerce_created_customer', 'apg_rgpd_registra_consentimiento_cliente' );
 
     /**
      * Inserta textos y checkbox de privacidad en el checkout de WooCommerce (shortcode clásico).
@@ -563,34 +645,46 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
      * @return void
      */
 	function apg_rgpd_valida_checkout() {
-		// Variables.
-		$textos = apg_rgpd_dame_textos();
-
 		/*
 		 * woocommerce_checkout_process sólo se dispara en WC_Checkout::process_checkout()
 		 * (woocommerce/includes/class-wc-checkout.php:1378), después de que esa misma función haya
-		 * verificado el nonce woocommerce-process_checkout en la línea 1357 y haya lanzado una
-		 * excepción si no era válido. Se vuelve a verificar aquí para no depender de ese contrato
-		 * ajeno y para no tener que silenciar el sniff.
+		 * verificado el nonce en la línea 1357. Se vuelve a verificar aquí, dentro de
+		 * apg_rgpd_aceptacion_woocommerce(), para no depender de ese contrato ajeno.
 		 */
-		$nonce = '';
-		if ( isset( $_REQUEST['woocommerce-process-checkout-nonce'] ) ) {
-			$nonce = sanitize_text_field( wp_unslash( $_REQUEST['woocommerce-process-checkout-nonce'] ) );
-		} elseif ( isset( $_REQUEST['_wpnonce'] ) ) {
-			$nonce = sanitize_text_field( wp_unslash( $_REQUEST['_wpnonce'] ) );
-		}
-
-		if ( ! wp_verify_nonce( $nonce, 'woocommerce-process_checkout' ) ) {
+		$aceptacion = apg_rgpd_aceptacion_woocommerce();
+		if ( 'checkout' !== $aceptacion['formulario'] ) {
 			return;
 		}
 
-		$privacidad = isset( $_POST['privacy'] ) ? sanitize_text_field( wp_unslash( $_POST['privacy'] ) ) : '';
+		// Variables.
+		$textos = apg_rgpd_dame_textos();
 
-		if ( is_checkout() && 'privacy-key' !== $privacidad ) {
+		if ( is_checkout() && ! $aceptacion['acepta'] ) {
 			wc_add_notice( esc_attr( $textos['validacion'] ), 'error' );
 		}
 	}
 	add_action( 'woocommerce_checkout_process', 'apg_rgpd_valida_checkout' );
+
+	/**
+	 * Deja constancia de la aceptación en el pedido de Finalizar compra clásico.
+	 *
+	 * Hasta la 1.3.0 sólo se validaba y no quedaba rastro en ningún sitio. El pedido se guarda
+	 * después de este gancho, así que basta con añadir los metadatos.
+	 *
+	 * @param WC_Order $pedido Pedido que se está creando.
+	 * @return void
+	 */
+	function apg_rgpd_registra_consentimiento_checkout( $pedido ) {
+		$aceptacion = apg_rgpd_aceptacion_woocommerce();
+		if ( 'checkout' !== $aceptacion['formulario'] || ! $aceptacion['acepta'] ) {
+			return;
+		}
+
+		foreach ( apg_rgpd_datos_consentimiento( 'woocommerce_checkout' ) as $clave => $valor ) {
+			$pedido->update_meta_data( $clave, $valor );
+		}
+	}
+	add_action( 'woocommerce_checkout_create_order', 'apg_rgpd_registra_consentimiento_checkout' );
 
 	/*
 	 * Aquí había un segundo script sólo para Finalizar compra clásico, que volvía a enganchar el
@@ -669,6 +763,22 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 			return;
 		}
 
+		$extensiones = $peticion->get_param( 'extensions' );
+		$acepta      = is_array( $extensiones ) && ! empty( $extensiones['apg-rgpd']['acepta'] );
+
+		/*
+		 * Deja constancia del consentimiento. El pedido se guarda después, en update_status(). Se
+		 * apunta antes de mirar el filtro: una tienda que no exige la aceptación sigue queriendo
+		 * registrar la de quien sí la marca.
+		 */
+		if ( $acepta ) {
+			foreach ( apg_rgpd_datos_consentimiento( 'woocommerce_checkout_block' ) as $clave => $valor ) {
+				$pedido->update_meta_data( $clave, $valor );
+			}
+
+			return;
+		}
+
 		/**
 		 * Permite desactivar la validación en servidor del checkout de bloques.
 		 *
@@ -677,14 +787,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 		 *
 		 * @param bool $valida Si se exige la aceptación.
 		 */
-		if ( ! apply_filters( 'apg_rgpd_valida_checkout_bloques', true ) ) {
-			return;
-		}
-
-		$extensiones = $peticion->get_param( 'extensions' );
-		$acepta      = is_array( $extensiones ) && ! empty( $extensiones['apg-rgpd']['acepta'] );
-
-		if ( ! $acepta ) {
+		if ( apply_filters( 'apg_rgpd_valida_checkout_bloques', true ) ) {
 			$textos = apg_rgpd_dame_textos();
 
 			/*
@@ -700,10 +803,6 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 				400
 			);
 		}
-
-		// Deja constancia del consentimiento. El pedido se guarda después, en update_status().
-		$pedido->update_meta_data( '_apg_rgpd_consentimiento', 'yes' );
-		$pedido->update_meta_data( '_apg_rgpd_consentimiento_fecha', gmdate( 'Y-m-d H:i:s' ) );
 	}
 
 	/**
@@ -929,6 +1028,12 @@ function apg_rgpd_desinstalar() {
 	delete_transient( 'apg_rgpd_plugin' );
 	delete_transient( 'apg_rgpd_jetpack' ); // Quedaba huérfano en la base de datos tras desinstalar.
 	delete_option( 'apg_rgpd' );
+
+	/*
+	 * Las versiones de los textos (apg_rgpd_versiones) y los consentimientos guardados en
+	 * comentarios, clientes y pedidos se quedan a propósito: son la prueba de que el visitante
+	 * aceptó, y el comercio tiene que poder aportarla aunque haya dejado de usar el plugin.
+	 */
 }
 /*
  * Se registra en cada carga y no en la activación: así queda cubierta también una instalación que

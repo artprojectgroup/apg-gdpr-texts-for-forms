@@ -4,7 +4,7 @@ Tags: woocommerce, gdpr, contact form 7
 Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 1.3.0
 WC requires at least: 5.6
 WC tested up to: 11.2.1
 License: GNU General Public License v3 or later
@@ -29,7 +29,10 @@ Add GDPR texts for WordPress and WooCommerce forms.
 * Adds the legal texts in the WooCommerce product rating form.
 * Adds the legal texts in the WooCommerce checkout form.
 * Adds a button to delete the account in the WooCommerce Account Details form.
-* Validates the privacy acceptance on the server and records it in the WooCommerce order.
+* Validates the privacy acceptance on the server.
+* Consent log: every acceptance in comments, WooCommerce registration and checkout is recorded with its date in UTC and the version of the texts shown.
+* Versioned legal texts: changing them does not alter what earlier consents say.
+* Exports the consent log to CSV, protected against spreadsheet formula injection.
 * Customizable appearance of the information block: sizes, colour and spacing.
 * Contextual help inside the plugin, in the *Help* tab of the settings screen, with one panel per block and a link to the full documentation.
 
@@ -80,8 +83,14 @@ The configuration is very simple since you will only have to customize the prede
 5. Screenshot of WooCommerce registration form.
 6. Screenshot of WooCommerce Account Details form.
 7. Screenshot of WooCommerce product review form.
+8. Consent log on the settings screen, with the CSV export button.
 
 == Changelog ==
+= 1.3.0 =
+* New consent log: comments, product reviews, WooCommerce registration and the classic checkout now record the acceptance too, not only the Checkout block.
+* New text versions: each consent points to a literal copy of the texts shown, so changing them no longer alters what earlier consents say.
+* New CSV export of the consent log on the settings screen, with date and time in UTC, form, email, version and exact text, protected against formula injection.
+* Fixed: the Checkout block failed with "Create an account" ticked, asking for a privacy acceptance that had already been given.
 = 1.2.1 =
 * The links to the website, the documentation, the donation and the support now open in the language of whoever is looking at the screen.
 = 1.2.0 =

@@ -361,4 +361,21 @@ $tab = 1;
 		</div>
 		<?php submit_button(); ?>
 	</form>
+	<?php
+	/*
+	 * Fuera del formulario de ajustes: es una descarga por admin-post.php, con su propio nonce, y
+	 * un formulario no puede ir dentro de otro.
+	 */
+	?>
+	<div id="apg-consentimientos">
+		<h2 class="title">
+			<?php esc_html_e( 'Consent log', 'apg-gdpr-texts-for-forms' ); ?>
+		</h2>
+		<p>
+			<?php esc_html_e( 'Every acceptance given in the comments, the WooCommerce registration and the checkout is recorded with its date and time in UTC and the version of the texts that was shown. Changing the texts creates a new version, so earlier consents still say what they said when they were given.', 'apg-gdpr-texts-for-forms' ); ?>
+		</p>
+		<p>
+			<a class="button" href="<?php echo esc_url( wp_nonce_url( admin_url( 'admin-post.php?action=apg_rgpd_exporta_consentimientos' ), 'apg_rgpd_exporta_consentimientos' ) ); ?>"><?php esc_html_e( 'Export consent log (CSV)', 'apg-gdpr-texts-for-forms' ); ?></a>
+		</p>
+	</div>
 </div>
