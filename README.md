@@ -9,11 +9,11 @@ Requires at least: 5.0
 Tested up to: 7.2
 Requires PHP: 7.4
 
-Stable tag: 1.3.0
+Stable tag: 1.4.0
 
 WC requires at least: 5.6
 
-WC tested up to: 11.2.1
+WC tested up to: 11.4.1
 License: GNU General Public License v3 or later
 
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -38,9 +38,10 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 - Añade los textos legales en el formulario de registro de WooCommerce.
 - Añade los textos legales en el formulario de valoración de producto de WooCommerce.
 - Añade los textos legales en el formulario de Finalizar compra de WooCommerce.
+- Pide también la aceptación en la página de pago del pedido, para los pedidos que no pasan por Finalizar compra: los que hace un asistente de IA por el UCP de WooCommerce y los creados en el escritorio.
 - Añade un botón para borrar la cuenta en el formulario de Detalles de la cuenta de WooCommerce.
 - Valida la aceptación de la privacidad en el servidor.
-- Registro de consentimientos: cada aceptación en comentarios, registro y Finalizar compra de WooCommerce queda guardada con su fecha en UTC y la versión de los textos mostrados.
+- Registro de consentimientos: cada aceptación en comentarios, registro, Finalizar compra y la página de pago del pedido de WooCommerce queda guardada con su fecha en UTC y la versión de los textos mostrados.
 - Textos legales versionados: cambiarlos no altera lo que dicen los consentimientos anteriores.
 - Exporta el registro de consentimientos a CSV, protegido contra la inyección de fórmulas en hojas de cálculo.
 - Apariencia personalizable del bloque de información: tamaños, color y separación.
@@ -95,6 +96,11 @@ Recuerda que puedes encontrar más [plugins para WordPress](https://artprojectgr
 La configuración es muy sencilla ya que sólo tendrás que personalizar los textos que el plugin trae preestablecidos.
 
 ## Changelog
+
+### 1.4.0
+- Los pedidos que se pagan sin pasar por Finalizar compra piden ahora la aceptación de la privacidad en la página de pago, y sin ella no se pagan: los que hace un asistente de IA por el UCP de WooCommerce y los creados en el escritorio para que el cliente los pague.
+- Corregido: la casilla de aceptación salía en la página de pago sin validarse ni quedar registrada, y volvía a salir en un pedido que ya la había aceptado en Finalizar compra.
+- Probado con WooCommerce 11.4.1.
 
 ### 1.3.0
 - Nuevo registro de consentimientos: los comentarios, las valoraciones de producto, el registro de WooCommerce y Finalizar compra clásico también dejan constancia de la aceptación, no sólo el bloque Finalizar compra.

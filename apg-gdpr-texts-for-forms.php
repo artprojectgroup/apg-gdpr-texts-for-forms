@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: APG GDPR texts for forms
-Version: 1.3.0
+Version: 1.4.0
 Plugin URI: https://artprojectgroup.es/plugins-para-wordpress/apg-textos-rgpd-para-formularios
 Description: Add GDPR texts for WordPress and WooCommerce forms.
 Author URI: https://artprojectgroup.es/
@@ -11,7 +11,7 @@ License URI: https://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 5.0
 Requires PHP: 7.4
 WC requires at least: 5.6
-WC tested up to: 11.2.1
+WC tested up to: 11.4.1
 Text Domain: apg-gdpr-texts-for-forms
 Domain Path: /languages
 
@@ -25,7 +25,7 @@ defined( 'ABSPATH' ) || exit;
 
 // Definimos constantes.
 define( 'DIRECCION_apg_rgpd', plugin_basename( __FILE__ ) );
-define( 'VERSION_apg_rgpd', '1.3.0' );
+define( 'VERSION_apg_rgpd', '1.4.0' );
 
 // Funciones generales de APG.
 require_once __DIR__ . '/includes/admin/funciones-apg.php';
@@ -548,17 +548,18 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 
 	/**
 	 * Aceptación de la casilla en los formularios de WooCommerce donde la pinta el plugin: el
-	 * registro de Mi cuenta y Finalizar compra clásico.
+	 * registro de Mi cuenta, Finalizar compra clásico y la página de pago del pedido.
 	 *
 	 * El formulario se reconoce por su nonce, y la casilla sólo se lee después de haberlo
 	 * verificado, en esta misma función. Se aceptan los mismos campos que acepta WooCommerce:
 	 * woocommerce-register-nonce o _wpnonce en el registro (WC_Form_Handler::process_registration(),
-	 * woocommerce/includes/class-wc-form-handler.php:1359-1360), y
+	 * woocommerce/includes/class-wc-form-handler.php:1359-1360),
 	 * woocommerce-process-checkout-nonce o _wpnonce en Finalizar compra
-	 * (WC_Checkout::process_checkout()). Sin un nonce válido de uno de los dos, la petición viene
+	 * (WC_Checkout::process_checkout()), y woocommerce-pay-nonce o _wpnonce en la página de pago
+	 * (WC_Form_Handler::pay_action()). Sin un nonce válido de uno de los tres, la petición viene
 	 * de otro sitio —la Store API, un alta desde la administración— y no hay casilla que mirar.
 	 *
-	 * @return array array( 'formulario' => 'registration'|'checkout'|'', 'acepta' => bool ).
+	 * @return array array( 'formulario' => 'registration'|'checkout'|'order_pay'|'', 'acepta' => bool ).
 	 */
 	function apg_rgpd_aceptacion_woocommerce() {
 		$resultado = array(
@@ -569,6 +570,7 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 		$nonces = array(
 			'registration' => array( 'woocommerce-register', 'woocommerce-register-nonce' ),
 			'checkout'     => array( 'woocommerce-process_checkout', 'woocommerce-process-checkout-nonce' ),
+			'order_pay'    => array( 'woocommerce-pay', 'woocommerce-pay-nonce' ),
 		);
 
 		$respaldo = isset( $_REQUEST['_wpnonce'] ) ? sanitize_text_field( wp_unslash( $_REQUEST['_wpnonce'] ) ) : '';
@@ -621,9 +623,21 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
     /**
      * Inserta textos y checkbox de privacidad en el checkout de WooCommerce (shortcode clásico).
      *
+     * También sale en la página de pago del pedido, porque la plantilla de pago de WooCommerce
+     * incluye checkout/terms.php (woocommerce/templates/checkout/form-pay.php:99) y es esa
+     * plantilla la que dispara este gancho. Ahí la casilla sólo se pide si al pedido le falta el
+     * consentimiento: un pago fallido que se reintenta conserva lo que ya se aceptó al finalizar
+     * la compra, con su fecha y su versión de los textos, y volver a preguntarlo pisaría esa
+     * prueba con una posterior.
+     *
      * @return void
      */
 	function apg_rgpd_checkout() {
+		$pedido = apg_rgpd_pedido_en_pago();
+		if ( $pedido && ! apg_rgpd_pedido_necesita_consentimiento( $pedido ) ) {
+			return;
+		}
+
 		// Variables.
 		$textos = apg_rgpd_dame_textos();
 
@@ -685,6 +699,92 @@ if ( is_plugin_active( 'woocommerce/woocommerce.php' ) ) {
 		}
 	}
 	add_action( 'woocommerce_checkout_create_order', 'apg_rgpd_registra_consentimiento_checkout' );
+
+	/**
+	 * Devuelve el pedido que se está pagando en la página de pago del pedido, o null.
+	 *
+	 * Se lee de $wp->query_vars como lo lee WC_Form_Handler::pay_action(), para que las dos
+	 * funciones coincidan siempre en qué pedido se está pagando.
+	 *
+	 * @return WC_Order|null
+	 */
+	function apg_rgpd_pedido_en_pago() {
+		global $wp;
+
+		if ( ! function_exists( 'wc_get_order' ) || ! isset( $wp->query_vars['order-pay'] ) ) {
+			return null;
+		}
+
+		$pedido = wc_get_order( absint( $wp->query_vars['order-pay'] ) );
+
+		return $pedido instanceof WC_Order ? $pedido : null;
+	}
+
+	/**
+	 * Si al pedido le falta el consentimiento, de modo que hay que pedírselo aquí.
+	 *
+	 * Un pedido que ya lo registró al finalizar la compra no se vuelve a preguntar: un pago
+	 * fallido que se reintenta conserva lo que ya aceptó, con su fecha y su versión de los textos.
+	 *
+	 * @param WC_Order $pedido Pedido que se está pagando.
+	 * @return bool
+	 */
+	function apg_rgpd_pedido_necesita_consentimiento( $pedido ) {
+		if ( ! $pedido instanceof WC_Order ) {
+			return false;
+		}
+
+		return 'yes' !== (string) $pedido->get_meta( APG_RGPD_META_CONSENTIMIENTO );
+	}
+
+	/**
+	 * Valida y deja constancia de la aceptación en la página de pago del pedido.
+	 *
+	 * WooCommerce 11.4 deja que un asistente de IA compre por el UCP, y el asistente no paga:
+	 * WooCommerce crea el pedido, lo deja pendiente y manda al comprador a esta página. Ninguno de
+	 * los ganchos del checkout llega a dispararse, así que hasta aquí el pedido se pagaba con la
+	 * casilla delante, pero sin validarla y sin dejar constancia, cuando en el checkout es
+	 * obligatoria. Un pedido creado en el escritorio y enviado al cliente para que lo pague entra
+	 * por este mismo sitio.
+	 *
+	 * Sin aceptar no se paga, igual que en el checkout: el pago se corta antes de llegar a la
+	 * pasarela y se devuelve al cliente a la misma página con el aviso. woocommerce_before_pay_action
+	 * se dispara en WC_Form_Handler::pay_action(), que ya ha verificado el nonce de pago y el
+	 * derecho del comprador sobre el pedido; la aceptación se lee de todos modos dentro de
+	 * apg_rgpd_aceptacion_woocommerce(), que vuelve a verificar ese nonce, para no depender de un
+	 * contrato ajeno. WC_Form_Handler::pay_action() abre el búfer de salida antes de lanzar el
+	 * gancho, así que la redirección sale sin que se hayan enviado cabeceras.
+	 *
+	 * @param WC_Order $pedido Pedido que se está pagando.
+	 * @return void
+	 */
+	function apg_rgpd_valida_order_pay( $pedido ) {
+		if ( ! $pedido instanceof WC_Order || ! apg_rgpd_pedido_necesita_consentimiento( $pedido ) ) {
+			return;
+		}
+
+		$aceptacion = apg_rgpd_aceptacion_woocommerce();
+		if ( 'order_pay' !== $aceptacion['formulario'] ) {
+			return;
+		}
+
+		if ( ! $aceptacion['acepta'] ) {
+			// Variables.
+			$textos = apg_rgpd_dame_textos();
+
+			wc_add_notice( esc_attr( $textos['validacion'] ), 'error' );
+			wp_safe_redirect( $pedido->get_checkout_payment_url() );
+			exit;
+		}
+
+		foreach ( apg_rgpd_datos_consentimiento( 'woocommerce_order_pay' ) as $clave => $valor ) {
+			$pedido->update_meta_data( $clave, $valor );
+		}
+
+		// El pedido no se guarda solo después de este gancho, al contrario que en el checkout.
+		$pedido->save();
+	}
+	add_action( 'woocommerce_before_pay_action', 'apg_rgpd_valida_order_pay' );
 
 	/*
 	 * Aquí había un segundo script sólo para Finalizar compra clásico, que volvía a enganchar el

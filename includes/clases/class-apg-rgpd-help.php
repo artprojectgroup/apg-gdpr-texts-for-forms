@@ -100,7 +100,7 @@ class APG_RGPD_Help {
 				'title' => __( 'What this does', 'apg-gdpr-texts-for-forms' ),
 				'items' => array(
 					__( 'The plugin adds to your forms the data protection information the GDPR requires, and the acceptance checkbox that goes with it, without you having to touch a single template.', 'apg-gdpr-texts-for-forms' ),
-					__( 'It reaches the native comment form, the WooCommerce registration form, the checkout —both the classic one and the Checkout block— and anywhere else you place its shortcode. The acceptance is checked on the server too, not only in the browser.', 'apg-gdpr-texts-for-forms' ),
+					__( 'It reaches the native comment form, the WooCommerce registration form, the checkout —both the classic one and the Checkout block—, the order payment page and anywhere else you place its shortcode. The acceptance is checked on the server too, not only in the browser.', 'apg-gdpr-texts-for-forms' ),
 					__( 'Everything on this screen is wording', 'apg-gdpr-texts-for-forms' ) => __( 'the texts come filled in with a sensible default, and what you write here replaces it. Read them before you publish: only you know what your site does with the data it collects.', 'apg-gdpr-texts-for-forms' ),
 				),
 			),
@@ -140,6 +140,7 @@ class APG_RGPD_Help {
 					__( 'The acceptance itself. It is required, and it is checked on the server as well as in the browser, so turning JavaScript off or posting straight to the API does not get around it.', 'apg-gdpr-texts-for-forms' ),
 					__( 'Label for checkbox', 'apg-gdpr-texts-for-forms' )        => __( 'what the visitor reads next to the box they have to tick.', 'apg-gdpr-texts-for-forms' ),
 					__( 'Description for validation', 'apg-gdpr-texts-for-forms' ) => __( 'the error shown when somebody sends the form without ticking it.', 'apg-gdpr-texts-for-forms' ),
+					__( 'Orders that skip the checkout', 'apg-gdpr-texts-for-forms' ) => __( 'an order placed by an AI assistant through WooCommerce UCP, or created here in the admin, is paid on the order payment page without ever passing the checkout. The checkbox is asked for and checked there too, and the order cannot be paid without it. An order that already accepted at the checkout is not asked again, so its original proof is kept.', 'apg-gdpr-texts-for-forms' ),
 				),
 			),
 
@@ -167,7 +168,7 @@ class APG_RGPD_Help {
 			'consents'  => array(
 				'title' => __( 'Consent log', 'apg-gdpr-texts-for-forms' ),
 				'items' => array(
-					__( 'Each acceptance of the checkbox is recorded where it belongs: in the comment, in the customer who registers from My account, or in the order of the checkout, both the classic one and the Checkout block. Forms built with other plugins keep their own acceptance field and are not recorded here.', 'apg-gdpr-texts-for-forms' ),
+					__( 'Each acceptance of the checkbox is recorded where it belongs: in the comment, in the customer who registers from My account, or in the order, whether it came from the checkout —the classic one or the Checkout block— or from the order payment page. Forms built with other plugins keep their own acceptance field and are not recorded here.', 'apg-gdpr-texts-for-forms' ),
 					__( 'Text versions', 'apg-gdpr-texts-for-forms' )            => __( 'the plugin keeps a literal copy of every set of texts that has been shown, including the privacy policy address. When you change a text, the next consent gets a new version and the earlier ones keep pointing to theirs. With WPML each language has its own version.', 'apg-gdpr-texts-for-forms' ),
 					__( 'Export consent log (CSV)', 'apg-gdpr-texts-for-forms' ) => __( 'downloads one row per consent with the date and time in UTC, the form, the comment, customer or order it belongs to, the email, the version and the exact text shown. Cells that a spreadsheet could read as a formula are neutralised.', 'apg-gdpr-texts-for-forms' ),
 					__( 'When uninstalling', 'apg-gdpr-texts-for-forms' )        => __( 'the consents and the text versions are kept, because they are your proof that the visitor accepted.', 'apg-gdpr-texts-for-forms' ),

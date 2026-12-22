@@ -48,6 +48,10 @@ function apg_rgpd_formularios_consentimiento() {
 			'nombre'    => __( 'Checkout block', 'apg-gdpr-texts-for-forms' ),
 			'finalidad' => 'woocommerce',
 		),
+		'woocommerce_order_pay'      => array(
+			'nombre'    => __( 'Order payment page', 'apg-gdpr-texts-for-forms' ),
+			'finalidad' => 'woocommerce',
+		),
 	);
 }
 

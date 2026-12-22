@@ -2,8 +2,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: APG GDPR texts for forms 1.3.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-gdpr-texts-for-forms\n"
-"POT-Creation-Date: 2026-12-02T08:30:57+00:00\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/apg-gdpr-texts-"
+"for-forms\n"
+"POT-Creation-Date: 2026-12-21T23:10:20+00:00\n"
 "PO-Revision-Date: 2026-05-09 20:31+0000\n"
 "Last-Translator: Art Project Group\n"
 "Language-Team: Español\n"
@@ -57,11 +58,11 @@ msgstr "Política de Privacidad"
 msgid "Comment Submission Failure"
 msgstr "Fallo en el envío del comentario"
 
-#: apg-gdpr-texts-for-forms.php:499 apg-gdpr-texts-for-forms.php:632
+#: apg-gdpr-texts-for-forms.php:499 apg-gdpr-texts-for-forms.php:649
 msgid "required"
 msgstr "requerido"
 
-#: apg-gdpr-texts-for-forms.php:726
+#: apg-gdpr-texts-for-forms.php:837
 msgid "Whether the customer has accepted the privacy policy."
 msgstr "Si el cliente ha aceptado la política de privacidad."
 
@@ -96,22 +97,21 @@ msgid "blog subscription management and comment moderation."
 msgstr "gestión de suscripciones al blog y moderación de comentarios."
 
 #: includes/admin/funciones-apg.php:192
-msgid ""
-"order processing or service activation, as well as related information."
+msgid "order processing or service activation, as well as related information."
 msgstr ""
-"la tramitación del pedido o la activación del servicio, así como información"
-" relacionada."
+"la tramitación del pedido o la activación del servicio, así como información "
+"relacionada."
 
 #: includes/admin/funciones-apg.php:193
 msgid ""
-"to respond to queries or any type of request made by the user through any of"
-" the forms of contact that are made available on the website. Sending "
+"to respond to queries or any type of request made by the user through any of "
+"the forms of contact that are made available on the website. Sending "
 "communications about products or services (with your consent)."
 msgstr ""
-"dar respuesta a las consultas o cualquier tipo de petición que sea realizada"
-" por el usuario a través de cualquiera de las formas de contacto que se "
-"ponen a su disposición en la página web. Envío de comunicaciones de "
-"productos o servicios (con su consentimiento)."
+"dar respuesta a las consultas o cualquier tipo de petición que sea realizada "
+"por el usuario a través de cualquiera de las formas de contacto que se ponen "
+"a su disposición en la página web. Envío de comunicaciones de productos o "
+"servicios (con su consentimiento)."
 
 #: includes/admin/funciones-apg.php:194
 #: includes/clases/class-apg-rgpd-help.php:133 includes/formulario.php:198
@@ -147,17 +147,16 @@ msgid ""
 "Are you sure you want to delete your account? Remember that this action is "
 "irreversible."
 msgstr ""
-"¿Estás seguro de que quieres eliminar tu cuenta? Recuerda que esta acción es"
-" irreversible."
+"¿Estás seguro de que quieres eliminar tu cuenta? Recuerda que esta acción es "
+"irreversible."
 
 #. translators: 1: Privacy settings link. 2: Plugin settings link.
 #: includes/admin/funciones-apg.php:235
 #, php-format
-msgid ""
-"Please configure the privacy page under %1$s or set a page/URL in %2$s."
+msgid "Please configure the privacy page under %1$s or set a page/URL in %2$s."
 msgstr ""
-"Por favor, configura la página de privacidad en %1$s o establece una "
-"página/URL en %2$s."
+"Por favor, configura la página de privacidad en %1$s o establece una página/"
+"URL en %2$s."
 
 #. translators: Privacy.
 #: includes/admin/funciones-apg.php:236 includes/formulario.php:220
@@ -239,14 +238,11 @@ msgstr ""
 #: includes/clases/class-apg-rgpd-help.php:103
 msgid ""
 "It reaches the native comment form, the WooCommerce registration form, the "
-"checkout —both the classic one and the Checkout block— and anywhere else you"
-" place its shortcode. The acceptance is checked on the server too, not only "
-"in the browser."
-msgstr ""
-"Llega al formulario de comentarios nativo, al de registro de WooCommerce, a "
-"Finalizar compra —al clásico y al bloque— y a cualquier otro sitio donde "
-"pongas su shortcode. La aceptación se comprueba también en el servidor, no "
-"sólo en el navegador."
+"checkout —both the classic one and the Checkout block—, the order payment "
+"page and anywhere else you place its shortcode. The acceptance is checked on "
+"the server too, not only in the browser."
+msgstr "Llega al formulario de comentarios de WordPress, al de registro de WooCommerce, a Finalizar compra —tanto el clásico como el bloque Finalizar compra—, a la página de pago del pedido y a cualquier otro sitio donde pongas su shortcode. La aceptación se comprueba también en el servidor, no sólo en el navegador."
+
 
 #: includes/clases/class-apg-rgpd-help.php:104
 msgid "Everything on this screen is wording"
@@ -255,11 +251,11 @@ msgstr "Todo lo de esta pantalla son textos"
 #: includes/clases/class-apg-rgpd-help.php:104
 msgid ""
 "the texts come filled in with a sensible default, and what you write here "
-"replaces it. Read them before you publish: only you know what your site does"
-" with the data it collects."
+"replaces it. Read them before you publish: only you know what your site does "
+"with the data it collects."
 msgstr ""
-"vienen rellenos con un texto razonable, y lo que escribas aquí lo sustituye."
-" Léelos antes de publicarlos: sólo tú sabes qué hace tu sitio con los datos "
+"vienen rellenos con un texto razonable, y lo que escribas aquí lo sustituye. "
+"Léelos antes de publicarlos: sólo tú sabes qué hace tu sitio con los datos "
 "que recoge."
 
 #: includes/clases/class-apg-rgpd-help.php:109 includes/formulario.php:64
@@ -275,8 +271,8 @@ msgid ""
 msgstr ""
 "El bloque termina con un enlace a tu política de privacidad, que es lo que "
 "completa la información. Este bloque sólo aparece cuando WordPress no tiene "
-"página de privacidad en Ajustes > Privacidad: si la tiene, se usa ésa y aquí"
-" no hay nada que elegir."
+"página de privacidad en Ajustes > Privacidad: si la tiene, se usa ésa y aquí "
+"no hay nada que elegir."
 
 #: includes/clases/class-apg-rgpd-help.php:112 includes/formulario.php:70
 msgid "Select a page"
@@ -296,8 +292,8 @@ msgid ""
 "an address outside this site, which takes priority over the page chosen "
 "above. Only shown after choosing Custom page."
 msgstr ""
-"una dirección fuera de este sitio, que manda sobre la página elegida arriba."
-" Sólo aparece al elegir Página personalizada."
+"una dirección fuera de este sitio, que manda sobre la página elegida arriba. "
+"Sólo aparece al elegir Página personalizada."
 
 #: includes/clases/class-apg-rgpd-help.php:118
 msgid "The information block"
@@ -308,8 +304,8 @@ msgid ""
 "What the visitor sees: one line that opens and closes, and under it who is "
 "responsible, what the data is used for and what rights they have."
 msgstr ""
-"Lo que ve el visitante: una línea que se abre y se cierra, y debajo quién es"
-" el responsable, para qué se usan los datos y qué derechos tiene."
+"Lo que ve el visitante: una línea que se abre y se cierra, y debajo quién es "
+"el responsable, para qué se usan los datos y qué derechos tiene."
 
 #: includes/clases/class-apg-rgpd-help.php:121
 msgid "Show information block"
@@ -373,9 +369,9 @@ msgstr ""
 
 #: includes/clases/class-apg-rgpd-help.php:132
 msgid ""
-"what the data is used for, with one text per form: Comments, WooCommerce and"
-" Default. The Comments one only appears when comments are open on this site,"
-" and the WooCommerce one only with WooCommerce installed."
+"what the data is used for, with one text per form: Comments, WooCommerce and "
+"Default. The Comments one only appears when comments are open on this site, "
+"and the WooCommerce one only with WooCommerce installed."
 msgstr ""
 "para qué se usan los datos, con un texto por formulario: Comentarios, "
 "WooCommerce y Predeterminado. El de Comentarios sólo aparece si este sitio "
@@ -397,12 +393,12 @@ msgstr "La casilla y la validación"
 #: includes/clases/class-apg-rgpd-help.php:140
 msgid ""
 "The acceptance itself. It is required, and it is checked on the server as "
-"well as in the browser, so turning JavaScript off or posting straight to the"
-" API does not get around it."
+"well as in the browser, so turning JavaScript off or posting straight to the "
+"API does not get around it."
 msgstr ""
-"La aceptación en sí. Es obligatoria, y se comprueba en el servidor además de"
-" en el navegador, así que desactivar JavaScript o escribir directamente a la"
-" API no la salta."
+"La aceptación en sí. Es obligatoria, y se comprueba en el servidor además de "
+"en el navegador, así que desactivar JavaScript o escribir directamente a la "
+"API no la salta."
 
 #: includes/clases/class-apg-rgpd-help.php:141
 msgid "Label for checkbox"
@@ -421,11 +417,26 @@ msgid "the error shown when somebody sends the form without ticking it."
 msgstr ""
 "el error que se muestra cuando alguien envía el formulario sin marcarla."
 
-#: includes/clases/class-apg-rgpd-help.php:147
+#: includes/clases/class-apg-rgpd-help.php:143
+msgid "Orders that skip the checkout"
+msgstr "Pedidos que no pasan por Finalizar compra"
+
+
+#: includes/clases/class-apg-rgpd-help.php:143
+msgid ""
+"an order placed by an AI assistant through WooCommerce UCP, or created here "
+"in the admin, is paid on the order payment page without ever passing the "
+"checkout. The checkbox is asked for and checked there too, and the order "
+"cannot be paid without it. An order that already accepted at the checkout is "
+"not asked again, so its original proof is kept."
+msgstr "un pedido que hace un asistente de IA por el UCP de WooCommerce, o que se crea aquí en el escritorio, se paga en la página de pago del pedido sin pasar por Finalizar compra. Ahí también se pide la casilla y se comprueba, y sin ella el pedido no se paga. A un pedido que ya la aceptó en Finalizar compra no se le vuelve a preguntar, así que conserva su prueba original."
+
+
+#: includes/clases/class-apg-rgpd-help.php:148
 msgid "WooCommerce"
 msgstr "WooCommerce"
 
-#: includes/clases/class-apg-rgpd-help.php:149
+#: includes/clases/class-apg-rgpd-help.php:150
 msgid ""
 "These two only appear with WooCommerce installed. They are the wording of "
 "the account deletion button that the plugin adds to My account, for the "
@@ -435,19 +446,19 @@ msgstr ""
 "de borrar la cuenta que el plugin añade a Mi cuenta, para que el cliente "
 "ejerza por su cuenta el derecho de supresión."
 
-#: includes/clases/class-apg-rgpd-help.php:150
+#: includes/clases/class-apg-rgpd-help.php:151
 msgid "Label for account deletion"
 msgstr "Etiqueta del borrado de cuenta"
 
-#: includes/clases/class-apg-rgpd-help.php:150
+#: includes/clases/class-apg-rgpd-help.php:151
 msgid "what the button says at the end of the account details form."
 msgstr "lo que dice el botón al final del formulario de datos de la cuenta."
 
-#: includes/clases/class-apg-rgpd-help.php:151
+#: includes/clases/class-apg-rgpd-help.php:152
 msgid "Description for deletion confirmation"
 msgstr "Texto de la confirmación del borrado"
 
-#: includes/clases/class-apg-rgpd-help.php:151
+#: includes/clases/class-apg-rgpd-help.php:152
 msgid ""
 "the question asked before deleting. Deleting is final and takes the "
 "customer's content with it, so this is the last chance to stop it. The "
@@ -457,41 +468,41 @@ msgstr ""
 "se lleva por delante el contenido del cliente, así que ésta es la última "
 "oportunidad de pararlo. El botón nunca se le muestra a un administrador."
 
-#: includes/clases/class-apg-rgpd-help.php:156
+#: includes/clases/class-apg-rgpd-help.php:157
 msgid "CSS"
 msgstr "CSS"
 
-#: includes/clases/class-apg-rgpd-help.php:158
+#: includes/clases/class-apg-rgpd-help.php:159
 msgid ""
-"Four fields instead of a box to write CSS in, so that nothing typed here can"
-" become an arbitrary rule. The screen shows below exactly the stylesheet "
-"they produce."
+"Four fields instead of a box to write CSS in, so that nothing typed here can "
+"become an arbitrary rule. The screen shows below exactly the stylesheet they "
+"produce."
 msgstr ""
 "Cuatro campos en lugar de una caja para escribir CSS, para que nada de lo "
 "que se teclee aquí pueda acabar siendo una regla cualquiera. La pantalla "
 "enseña debajo la hoja de estilos exacta que producen."
 
-#: includes/clases/class-apg-rgpd-help.php:159 includes/formulario.php:279
+#: includes/clases/class-apg-rgpd-help.php:160 includes/formulario.php:279
 msgid "Header size"
 msgstr "Tamaño de la cabecera"
 
-#: includes/clases/class-apg-rgpd-help.php:159
+#: includes/clases/class-apg-rgpd-help.php:160
 msgid "the size of the line that opens and closes the block. 100% by default."
 msgstr "el tamaño de la línea que abre y cierra el bloque. 100% de serie."
 
-#: includes/clases/class-apg-rgpd-help.php:160 includes/formulario.php:289
+#: includes/clases/class-apg-rgpd-help.php:161 includes/formulario.php:289
 msgid "Information text size"
 msgstr "Tamaño del texto informativo"
 
-#: includes/clases/class-apg-rgpd-help.php:160
+#: includes/clases/class-apg-rgpd-help.php:161
 msgid "the size of what is inside once it is open. 80% by default."
 msgstr "el tamaño de lo que hay dentro una vez abierto. 80% de serie."
 
-#: includes/clases/class-apg-rgpd-help.php:161 includes/formulario.php:299
+#: includes/clases/class-apg-rgpd-help.php:162 includes/formulario.php:299
 msgid "Text colour"
 msgstr "Color del texto"
 
-#: includes/clases/class-apg-rgpd-help.php:161
+#: includes/clases/class-apg-rgpd-help.php:162
 msgid ""
 "empty, the block inherits the colour of your theme, which is what keeps it "
 "readable on a dark one."
@@ -499,51 +510,49 @@ msgstr ""
 "vacío, el bloque hereda el color de tu tema, que es lo que lo mantiene "
 "legible en uno oscuro."
 
-#: includes/clases/class-apg-rgpd-help.php:162 includes/formulario.php:308
+#: includes/clases/class-apg-rgpd-help.php:163 includes/formulario.php:308
 msgid "Top spacing"
 msgstr "Separación superior"
 
-#: includes/clases/class-apg-rgpd-help.php:162
+#: includes/clases/class-apg-rgpd-help.php:163
 msgid ""
 "the gap between the block and whatever is above it. Empty, none is added."
 msgstr ""
 "el hueco entre el bloque y lo que tenga encima. Vacío, no se añade ninguno."
 
-#: includes/clases/class-apg-rgpd-help.php:163
+#: includes/clases/class-apg-rgpd-help.php:164
 msgid "Units"
 msgstr "Unidades"
 
-#: includes/clases/class-apg-rgpd-help.php:163
+#: includes/clases/class-apg-rgpd-help.php:164
 msgid ""
 "the sizes accept %, px, em, rem, pt, vw, vh, ch and ex. A number on its own "
 "means % in the sizes and px in the spacing, and anything else is discarded "
 "and falls back to the default."
 msgstr ""
 "los tamaños admiten %, px, em, rem, pt, vw, vh, ch y ex. Un número suelto "
-"son % en los tamaños y px en la separación, y lo que no encaje se descarta y"
-" vuelve al valor de serie."
+"son % en los tamaños y px en la separación, y lo que no encaje se descarta y "
+"vuelve al valor de serie."
 
-#: includes/clases/class-apg-rgpd-help.php:168 includes/formulario.php:372
+#: includes/clases/class-apg-rgpd-help.php:169 includes/formulario.php:372
 msgid "Consent log"
 msgstr "Registro de consentimientos"
 
-#: includes/clases/class-apg-rgpd-help.php:170
+#: includes/clases/class-apg-rgpd-help.php:171
 msgid ""
 "Each acceptance of the checkbox is recorded where it belongs: in the "
-"comment, in the customer who registers from My account, or in the order of "
-"the checkout, both the classic one and the Checkout block. Forms built with "
-"other plugins keep their own acceptance field and are not recorded here."
-msgstr ""
-"Cada aceptación de la casilla queda guardada donde corresponde: en el "
-"comentario, en el cliente que se registra desde Mi cuenta o en el pedido de "
-"Finalizar compra, tanto el clásico como el bloque. Los formularios hechos "
-"con otros plugins usan su propio campo de aceptación y no se registran aquí."
+"comment, in the customer who registers from My account, or in the order, "
+"whether it came from the checkout —the classic one or the Checkout block— or "
+"from the order payment page. Forms built with other plugins keep their own "
+"acceptance field and are not recorded here."
+msgstr "Cada aceptación de la casilla queda registrada donde le corresponde: en el comentario, en el cliente que se registra desde Mi cuenta, o en el pedido, venga de Finalizar compra —el clásico o el bloque Finalizar compra— o de la página de pago del pedido. Los formularios de otros plugins conservan su propio campo de aceptación y no se registran aquí."
 
-#: includes/clases/class-apg-rgpd-help.php:171
+
+#: includes/clases/class-apg-rgpd-help.php:172
 msgid "Text versions"
 msgstr "Versiones de los textos"
 
-#: includes/clases/class-apg-rgpd-help.php:171
+#: includes/clases/class-apg-rgpd-help.php:172
 msgid ""
 "the plugin keeps a literal copy of every set of texts that has been shown, "
 "including the privacy policy address. When you change a text, the next "
@@ -551,15 +560,15 @@ msgid ""
 "With WPML each language has its own version."
 msgstr ""
 "el plugin guarda una copia literal de cada juego de textos que se ha "
-"mostrado, incluida la dirección de la política de privacidad. Cuando cambias"
-" un texto, el siguiente consentimiento estrena versión y los anteriores "
+"mostrado, incluida la dirección de la política de privacidad. Cuando cambias "
+"un texto, el siguiente consentimiento estrena versión y los anteriores "
 "siguen apuntando a la suya. Con WPML, cada idioma tiene su propia versión."
 
-#: includes/clases/class-apg-rgpd-help.php:172 includes/formulario.php:378
+#: includes/clases/class-apg-rgpd-help.php:173 includes/formulario.php:378
 msgid "Export consent log (CSV)"
 msgstr "Exportar el registro de consentimientos (CSV)"
 
-#: includes/clases/class-apg-rgpd-help.php:172
+#: includes/clases/class-apg-rgpd-help.php:173
 msgid ""
 "downloads one row per consent with the date and time in UTC, the form, the "
 "comment, customer or order it belongs to, the email, the version and the "
@@ -571,11 +580,11 @@ msgstr ""
 "versión y el texto exacto que se mostró. Las celdas que una hoja de cálculo "
 "podría tomar por una fórmula se neutralizan."
 
-#: includes/clases/class-apg-rgpd-help.php:173
+#: includes/clases/class-apg-rgpd-help.php:174
 msgid "When uninstalling"
 msgstr "Al desinstalar"
 
-#: includes/clases/class-apg-rgpd-help.php:173
+#: includes/clases/class-apg-rgpd-help.php:174
 msgid ""
 "the consents and the text versions are kept, because they are your proof "
 "that the visitor accepted."
@@ -583,48 +592,48 @@ msgstr ""
 "los consentimientos y las versiones de los textos se conservan, porque son "
 "tu prueba de que el visitante aceptó."
 
-#: includes/clases/class-apg-rgpd-help.php:178
+#: includes/clases/class-apg-rgpd-help.php:179
 msgid "The shortcode"
 msgstr "El shortcode"
 
-#: includes/clases/class-apg-rgpd-help.php:180
+#: includes/clases/class-apg-rgpd-help.php:181
 msgid ""
-"For any other form: a contact form, a newsletter form, one built with a page"
-" builder. The screen shows a live preview of it under its description."
+"For any other form: a contact form, a newsletter form, one built with a page "
+"builder. The screen shows a live preview of it under its description."
 msgstr ""
 "Para cualquier otro formulario: uno de contacto, uno de suscripción, uno "
 "hecho con un constructor de páginas. La pantalla enseña debajo una vista "
 "previa en vivo."
 
-#: includes/clases/class-apg-rgpd-help.php:181
+#: includes/clases/class-apg-rgpd-help.php:182
 msgid "the information block, with the Default purposes text."
 msgstr "el bloque de información, con el texto de finalidades Predeterminado."
 
-#: includes/clases/class-apg-rgpd-help.php:182
+#: includes/clases/class-apg-rgpd-help.php:183
 msgid "type"
 msgstr "type"
 
-#: includes/clases/class-apg-rgpd-help.php:182
+#: includes/clases/class-apg-rgpd-help.php:183
 msgid ""
 "which purposes text to use: comments, woocommerce, or contact, which is the "
 "default. An unknown value falls back to contact."
 msgstr ""
-"qué texto de finalidades usar: comments, woocommerce o contact, que es el de"
-" serie. Un valor desconocido cae en contact."
+"qué texto de finalidades usar: comments, woocommerce o contact, que es el de "
+"serie. Un valor desconocido cae en contact."
 
-#: includes/clases/class-apg-rgpd-help.php:183
+#: includes/clases/class-apg-rgpd-help.php:184
 msgid "class"
 msgstr "class"
 
-#: includes/clases/class-apg-rgpd-help.php:183
+#: includes/clases/class-apg-rgpd-help.php:184
 msgid "an extra CSS class on the block, to style that one differently."
 msgstr "una clase CSS más en el bloque, para maquetar ése de otra manera."
 
-#: includes/clases/class-apg-rgpd-help.php:184
+#: includes/clases/class-apg-rgpd-help.php:185
 msgid "Contact Form 7"
 msgstr "Contact Form 7"
 
-#: includes/clases/class-apg-rgpd-help.php:184
+#: includes/clases/class-apg-rgpd-help.php:185
 msgid ""
 "works out of the box: the plugin makes its forms expand shortcodes, so the "
 "block can be placed straight in the form."
@@ -649,62 +658,67 @@ msgstr "Finalizar compra"
 msgid "Checkout block"
 msgstr "Bloque Finalizar compra"
 
-#: includes/consentimientos.php:226
+#: includes/consentimientos.php:52
+msgid "Order payment page"
+msgstr "Página de pago del pedido"
+
+
+#: includes/consentimientos.php:230
 msgid "You do not have permission to export the consent log."
 msgstr "No tienes permiso para exportar el registro de consentimientos."
 
-#: includes/consentimientos.php:246
+#: includes/consentimientos.php:250
 msgid "Date (UTC)"
 msgstr "Fecha (UTC)"
 
-#: includes/consentimientos.php:247
+#: includes/consentimientos.php:251
 msgid "Form"
 msgstr "Formulario"
 
-#: includes/consentimientos.php:248
+#: includes/consentimientos.php:252
 msgid "Reference"
 msgstr "Referencia"
 
-#: includes/consentimientos.php:249
+#: includes/consentimientos.php:253
 msgid "Email"
 msgstr "Correo electrónico"
 
-#: includes/consentimientos.php:250
+#: includes/consentimientos.php:254
 msgid "Text version"
 msgstr "Versión del texto"
 
-#: includes/consentimientos.php:251
+#: includes/consentimientos.php:255
 msgid "Text shown"
 msgstr "Texto mostrado"
 
-#: includes/consentimientos.php:252
+#: includes/consentimientos.php:256
 msgid "Text fingerprint (SHA-256)"
 msgstr "Huella del texto (SHA-256)"
 
 #. translators: %d: comment ID.
-#: includes/consentimientos.php:287
+#: includes/consentimientos.php:291
 #, php-format
 msgid "Comment #%d"
 msgstr "Comentario n.º %d"
 
 #. translators: 1: user ID, 2: user login.
-#: includes/consentimientos.php:318
+#: includes/consentimientos.php:334
 #, php-format
 msgid "User #%1$d (%2$s)"
 msgstr "Usuario n.º %1$d (%2$s)"
 
 #. translators: %s: order number.
-#: includes/consentimientos.php:405
+#: includes/consentimientos.php:421
 #, php-format
 msgid "Order #%s"
 msgstr "Pedido n.º %s"
 
-#: includes/consentimientos.php:445
+#: includes/consentimientos.php:461
 msgid "Not recorded: consent given before version 1.3.0 of the plugin."
 msgstr ""
 "No registrado: consentimiento dado antes de la versión 1.3.0 del plugin."
 
-#: includes/consentimientos.php:449
+#: includes/consentimientos.php:465
 msgid "Not available: the stored version does not match its fingerprint."
 msgstr "No disponible: la versión guardada no coincide con su huella."
 
@@ -738,8 +752,7 @@ msgstr "Opciones para %s."
 
 #: includes/formulario.php:52
 msgid "Add the legal texts to adapt WordPress and WooCommerce to the GDPR."
-msgstr ""
-"Añade los textos legales para adaptar WordPress y WooCommerce al RGPD."
+msgstr "Añade los textos legales para adaptar WordPress y WooCommerce al RGPD."
 
 #: includes/formulario.php:74
 msgid "None"
@@ -751,8 +764,8 @@ msgstr "Página personalizada"
 
 #: includes/formulario.php:92
 msgid ""
-"Choose a page to use as the Privacy Policy link when the site setting is not"
-" available."
+"Choose a page to use as the Privacy Policy link when the site setting is not "
+"available."
 msgstr ""
 "Elige una página para usarla como enlace a la Política de Privacidad cuando "
 "la configuración del sitio no esté disponible."
@@ -828,8 +841,8 @@ msgstr "Valor para la descripción de Fines del tratamiento de los comentarios"
 
 #: includes/formulario.php:217
 msgid ""
-"<code>[privacy_policy]</code> will be automatically replaced by the link you"
-" have configured in this plugin."
+"<code>[privacy_policy]</code> will be automatically replaced by the link you "
+"have configured in this plugin."
 msgstr ""
 "<code>[privacy_policy]</code> se sustituirá automáticamente por el enlace "
 "que hayas configurado en este plugin."
@@ -900,8 +913,8 @@ msgstr "Déjalo vacío para heredar el color de tu tema."
 
 #: includes/formulario.php:312
 msgid ""
-"Space between the information block and whatever is above it. Leave it empty"
-" to not add any."
+"Space between the information block and whatever is above it. Leave it empty "
+"to not add any."
 msgstr ""
 "Espacio entre el bloque de información y lo que tenga encima. Déjalo vacío "
 "para no añadir ninguno."
@@ -919,8 +932,8 @@ msgstr "Información sobre el CSS"
 
 #: includes/formulario.php:323
 msgid ""
-"This plugin injects custom CSS when adding the legal texts. With the options"
-" above, the following CSS is injected alongside the text:"
+"This plugin injects custom CSS when adding the legal texts. With the options "
+"above, the following CSS is injected alongside the text:"
 msgstr ""
 "Este plugin inyecta CSS personalizado al añadir los textos legales. Con las "
 "opciones de arriba, este es el CSS que se inyecta junto al texto:"
@@ -932,11 +945,11 @@ msgstr "Información sobre el shortcode"
 #: includes/formulario.php:332
 msgid ""
 "This plugin includes the shortcode <code>[apg_rgpd]</code> that allows you "
-"to display these texts in any form. You can customize it with the "
-"<em>type</em> and <em>class</em> attributes."
+"to display these texts in any form. You can customize it with the <em>type</"
+"em> and <em>class</em> attributes."
 msgstr ""
-"Este plugin incluye el shortcode <code>[apg_rgpd]</code> que permite mostrar"
-" estos textos de cualquier formulario. Puedes personalizarlo con los "
+"Este plugin incluye el shortcode <code>[apg_rgpd]</code> que permite mostrar "
+"estos textos de cualquier formulario. Puedes personalizarlo con los "
 "atributos  <em>type</em> y <em>class</em>."
 
 #: includes/formulario.php:334
@@ -952,8 +965,8 @@ msgid ""
 "The <em>class</em> attribute can be used to customize the appearance using "
 "custom CSS."
 msgstr ""
-"El atributo <em>class</em> se puede utilizar para personalizar la apariencia"
-" utilizando CSS personalizado."
+"El atributo <em>class</em> se puede utilizar para personalizar la apariencia "
+"utilizando CSS personalizado."
 
 #: includes/formulario.php:345
 msgid "Example of use:"
@@ -965,8 +978,8 @@ msgstr "Vista previa del shortcode <code>[apg_rgpd]</code>:"
 
 #: includes/formulario.php:375
 msgid ""
-"Every acceptance given in the comments, the WooCommerce registration and the"
-" checkout is recorded with its date and time in UTC and the version of the "
+"Every acceptance given in the comments, the WooCommerce registration and the "
+"checkout is recorded with its date and time in UTC and the version of the "
 "texts that was shown. Changing the texts creates a new version, so earlier "
 "consents still say what they said when they were given."
 msgstr ""
@@ -977,8 +990,32 @@ msgstr ""
 "dieron."
 
 #~ msgid ""
+#~ "It reaches the native comment form, the WooCommerce registration form, "
+#~ "the checkout —both the classic one and the Checkout block— and anywhere "
+#~ "else you place its shortcode. The acceptance is checked on the server "
+#~ "too, not only in the browser."
+#~ msgstr ""
+#~ "Llega al formulario de comentarios nativo, al de registro de WooCommerce, "
+#~ "a Finalizar compra —al clásico y al bloque— y a cualquier otro sitio "
+#~ "donde pongas su shortcode. La aceptación se comprueba también en el "
+#~ "servidor, no sólo en el navegador."
+
+#~ msgid ""
+#~ "Each acceptance of the checkbox is recorded where it belongs: in the "
+#~ "comment, in the customer who registers from My account, or in the order "
+#~ "of the checkout, both the classic one and the Checkout block. Forms built "
+#~ "with other plugins keep their own acceptance field and are not recorded "
+#~ "here."
+#~ msgstr ""
+#~ "Cada aceptación de la casilla queda guardada donde corresponde: en el "
+#~ "comentario, en el cliente que se registra desde Mi cuenta o en el pedido "
+#~ "de Finalizar compra, tanto el clásico como el bloque. Los formularios "
+#~ "hechos con otros plugins usan su propio campo de aceptación y no se "
+#~ "registran aquí."
+
+#~ msgid ""
 #~ "This plugin injects custom CSS when adding the legal texts. The following "
 #~ "CSS is injected alongside the text:"
 #~ msgstr ""
-#~ "Este plugin inyecta CSS personalizado al añadir los textos legales. Este es "
-#~ "el CSS que se inyecta junto al texto:"
+#~ "Este plugin inyecta CSS personalizado al añadir los textos legales. Este "
+#~ "es el CSS que se inyecta junto al texto:"
