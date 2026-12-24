@@ -28,7 +28,7 @@ Add GDPR texts for WordPress and WooCommerce forms.
 * Adds the legal texts in the WooCommerce registration form.
 * Adds the legal texts in the WooCommerce product rating form.
 * Adds the legal texts in the WooCommerce checkout form.
-* Asks for the acceptance on the order payment page as well, for orders that never pass the checkout: those an AI assistant places through WooCommerce UCP and those created in the admin.
+* Asks for the acceptance on the order payment page as well, for orders that never pass the checkout: those an AI assistant places through WooCommerce's Universal Commerce Protocol (UCP) and those created in the admin.
 * Adds a button to delete the account in the WooCommerce Account Details form.
 * Validates the privacy acceptance on the server.
 * Consent log: every acceptance in comments, WooCommerce registration, checkout and the order payment page is recorded with its date in UTC and the version of the texts shown.
@@ -88,7 +88,7 @@ The configuration is very simple since you will only have to customize the prede
 
 == Changelog ==
 = 1.4.0 =
-* Orders paid without passing through the checkout now ask for the privacy acceptance on the order payment page and cannot be paid without it: those an AI assistant places through WooCommerce UCP, and those created in the admin and sent to the customer to pay.
+* Orders paid without passing through the checkout now ask for the privacy acceptance on the order payment page and cannot be paid without it: those an AI assistant places through WooCommerce's Universal Commerce Protocol (UCP), and those created in the admin and sent to the customer to pay.
 * Fixed: the acceptance checkbox was shown on the order payment page without being validated or recorded, and it was shown again on an order that had already accepted at the checkout.
 * Tested with WooCommerce 11.4.1.
 = 1.3.0 =

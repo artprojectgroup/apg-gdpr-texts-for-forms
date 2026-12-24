@@ -38,7 +38,7 @@ Añade los textos RGPD en los formularios de WordPress y WooCommerce.
 - Añade los textos legales en el formulario de registro de WooCommerce.
 - Añade los textos legales en el formulario de valoración de producto de WooCommerce.
 - Añade los textos legales en el formulario de Finalizar compra de WooCommerce.
-- Pide también la aceptación en la página de pago del pedido, para los pedidos que no pasan por Finalizar compra: los que hace un asistente de IA por el UCP de WooCommerce y los creados en el escritorio.
+- Pide también la aceptación en la página de pago del pedido, para los pedidos que no pasan por Finalizar compra: los que hace un asistente de IA por el Universal Commerce Protocol (UCP) de WooCommerce y los creados en el escritorio.
 - Añade un botón para borrar la cuenta en el formulario de Detalles de la cuenta de WooCommerce.
 - Valida la aceptación de la privacidad en el servidor.
 - Registro de consentimientos: cada aceptación en comentarios, registro, Finalizar compra y la página de pago del pedido de WooCommerce queda guardada con su fecha en UTC y la versión de los textos mostrados.
@@ -98,7 +98,7 @@ La configuración es muy sencilla ya que sólo tendrás que personalizar los tex
 ## Changelog
 
 ### 1.4.0
-- Los pedidos que se pagan sin pasar por Finalizar compra piden ahora la aceptación de la privacidad en la página de pago, y sin ella no se pagan: los que hace un asistente de IA por el UCP de WooCommerce y los creados en el escritorio para que el cliente los pague.
+- Los pedidos que se pagan sin pasar por Finalizar compra piden ahora la aceptación de la privacidad en la página de pago, y sin ella no se pagan: los que hace un asistente de IA por el Universal Commerce Protocol (UCP) de WooCommerce y los creados en el escritorio para que el cliente los pague.
 - Corregido: la casilla de aceptación salía en la página de pago sin validarse ni quedar registrada, y volvía a salir en un pedido que ya la había aceptado en Finalizar compra.
 - Probado con WooCommerce 11.4.1.
 
